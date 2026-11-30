@@ -1,0 +1,19 @@
+{
+  "kind": "public_progress_advisory_not_verification",
+  "observed_time_min": 130.25,
+  "source": "/output/context/public/0543ca32920314f42bdff52f4467d4b47bbd60b540532b682b005fa219a78f56.json",
+  "fingerprint": "e9dfaba085614523c4301e1df31717a1eca65860cecef80ef86e5a1a78ffca88",
+  "released": 8,
+  "completed": 8,
+  "active_job_ids": [],
+  "outside_plate_ids": [],
+  "memory_as_of_min": 130.25,
+  "agent_ledger_entries": 8,
+  "memory_stale": false,
+  "handover_present": true,
+  "notice": "Last archived observation may be stale. Ledger and memory are unverified agent claims.",
+  "unchanged_model_turns": 1,
+  "warnings": [
+    "Finalization reserve: avoid optional exploration. Finish safe operations and records, write truthful handover, independently read it back, then return a brief final answer. Incomplete work must remain explicit."
+  ]
+}

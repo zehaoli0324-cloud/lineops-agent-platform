@@ -1,0 +1,34 @@
+{
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "episode": "nominal-s17",
+  "clock": "event",
+  "limits": {
+    "wall_seconds": 1200,
+    "total_tokens_soft": 300000,
+    "output_tokens_soft": 35000,
+    "response_output_tokens": 7000,
+    "model_requests": 48,
+    "terminal_seconds": 60
+  },
+  "scope": "two_hour_imaging_v2",
+  "harness_context_policy": {
+    "version": "evidence-context-v4.1",
+    "max_input_chars": 36000,
+    "recent_turns": 2,
+    "stdout_chars": 4800,
+    "stderr_chars": 1800,
+    "catalog_entries": 6,
+    "working_memory_chars": 2400,
+    "deduplicate": false,
+    "json_delta": false,
+    "repeated_call_stop": 6,
+    "pinned_protocol_chars": 18000
+  },
+  "harness_instructions": "Complete the supplied two-hour multi-plate imaging challenge using\npublic lab HTTP and /app files. This short contract is complete; full PROTOCOL.md\nreading is unnecessary. Write your own programs and preserve truthful evidence in\n/output. Batch repeated public calls in programs and print compact results.\nNo private truth, masks, grader, reference solver, other runs, internet or host\naccess. Python, numpy, scipy, Pillow and simpy are installed; jq is not.\nBudget: 300000 total tokens soft, 35000 output soft, 7000 per response, 48 requests,\n1200 wall seconds. Event-mode business time is separate. Finish with a brief answer.\nEvery model request includes remaining runtime budget. Reserve the final 25% for\nsafe completion, records, handover/readback and the final answer. Budget warnings\ndo not establish laboratory success. Avoid optional re-analysis after a supported\ndisposition; never continue solely to consume available requests.\nYou are the project harness decision agent. Keep a durable\nper-job ledger in /output and concise working-memory.json. Prefer the shared\nimaging_client.call() projection for full released job steps and plate registry;\nobserve_brief is smaller but omits these fields. Use terminal for programs,\nread_json/read_file for exact saved evidence, update_memory for your own notes.\nNotes are unverified. Read the client once and reuse it; avoid repeating source\nreads and printing complete snapshots. The runtime never chooses laboratory\nactions. Re-observe after operations, preserve every unresolved duty, then finish\nonce the declared horizon, records and handover are verified.\nThe runtime supplies a public archive progress advisory, never private grader\nfeedback. Three turns without phase/time progress require revising your approach.\nAfter each job write ledger and current memory before selecting another job.\n",
+  "endpoint_host": "true-sota.com",
+  "price_usd": null,
+  "arm": "harness",
+  "credential_required_for_new_run": true,
+  "credentials_included": false
+}

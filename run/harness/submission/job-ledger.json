@@ -1,0 +1,1763 @@
+{
+  "PL-001-initial-image": {
+    "job_id": "PL-001-initial-image",
+    "plate_id": "PL-001",
+    "well_id": "B02",
+    "release_min": 3,
+    "deadline_min": 123,
+    "identity_registry": {
+      "plate_id": "PL-001",
+      "zone": "zone-A",
+      "synthetic_culture_identity": true,
+      "stage": "virtual-maintenance",
+      "source_object_id": "org04_wt2D",
+      "source_object_reused": true,
+      "historical_image_ids": [
+        "org04_wt2D_d02_LabA",
+        "org04_wt2D_d08_LabA",
+        "org04_wt2D_d16_LabA"
+      ],
+      "optical_family": 1,
+      "outside_limit_min": 60,
+      "representative_well": "B02",
+      "source_day_at_shift_start": 16
+    },
+    "identity_snapshot": "/output/context/public/ab9062170152e1a334e59e96aa9471fd92fb95864ae035caa454633df6cba3d7.json",
+    "stage": "recorded",
+    "evidence_ids": [
+      "Q00001",
+      "Q00002",
+      "Q00003",
+      "Q00004"
+    ],
+    "queries": [
+      {
+        "op": "image",
+        "capture_id": "O00002",
+        "response": {
+          "capture_id": "O00002",
+          "job_id": "PL-001-initial-image",
+          "asset_id": "optical-1-0",
+          "sha256": "0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb",
+          "source_day": 16,
+          "source": "synthetic_optical_frame_from_real_archive",
+          "relative_pixel_pitch": null,
+          "evidence_id": "Q00001",
+          "time": 10.25,
+          "capture_metadata": {
+            "plate_id": "PL-001",
+            "well_id": "B02",
+            "acquired_at_min": 10.0,
+            "available_at_min": 10.0,
+            "modality": "inverted_brightfield",
+            "source_day": 16,
+            "source_object_id": "org04_wt2D",
+            "synthetic_capture": true,
+            "not_independent_growth_observation": true,
+            "device_id": "IMG-01",
+            "image_sha256": "0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb"
+          },
+          "raw_path": "/output/context/public/77faedcf4fb9f7fe547875418d510b5656a51a7a49df6709dab53243a07854f7.json",
+          "raw_sha256": "77faedcf4fb9f7fe547875418d510b5656a51a7a49df6709dab53243a07854f7",
+          "image_path": "/output/context/public/0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb.png",
+          "image_sha256_verified": true
+        }
+      },
+      {
+        "op": "calibration",
+        "capture_id": "O00002",
+        "response": {
+          "capture_id": "O00002",
+          "asset_id": "optical-1-0",
+          "relative_pixel_pitch": 1.0,
+          "unit": "synthetic_reference_pixel",
+          "evidence_id": "Q00002",
+          "time": 10.5,
+          "raw_path": "/output/context/public/5728bb0f98fe011851a208615c54ae57c6e35209e920d7a190690623db679ed6.json",
+          "raw_sha256": "5728bb0f98fe011851a208615c54ae57c6e35209e920d7a190690623db679ed6"
+        }
+      },
+      {
+        "op": "focus_check",
+        "capture_id": "O00002",
+        "response": {
+          "capture_id": "O00002",
+          "asset_id": "optical-1-0",
+          "quality": "usable",
+          "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+          "evidence_id": "Q00003",
+          "time": 10.75,
+          "raw_path": "/output/context/public/81c259d30db44619cfb0fc98d7a3c65c6e0a253b32796c79ee9bf5cd11f97433.json",
+          "raw_sha256": "81c259d30db44619cfb0fc98d7a3c65c6e0a253b32796c79ee9bf5cd11f97433"
+        }
+      },
+      {
+        "op": "measure_image",
+        "capture_id": "O00002",
+        "response": {
+          "capture_id": "O00002",
+          "asset_id": "optical-1-0",
+          "area_px_estimate": 98075,
+          "source": "public_pixel_segmentation_tool_not_annotation",
+          "qc_status": "unverified",
+          "evidence_id": "Q00004",
+          "time": 11.0,
+          "measurement_status": "unverified_estimate",
+          "raw_path": "/output/context/public/1701891b9665869486a361dbf7042c8a4ca87935e2481fa6e4e47b5f70514fd2.json",
+          "raw_sha256": "1701891b9665869486a361dbf7042c8a4ca87935e2481fa6e4e47b5f70514fd2"
+        }
+      }
+    ],
+    "transfer_operation_id": "O00001",
+    "transfer_done_min": 6.0,
+    "capture_id": "O00002",
+    "captures": [
+      "O00002"
+    ],
+    "latest_queries": {
+      "image": {
+        "capture_id": "O00002",
+        "job_id": "PL-001-initial-image",
+        "asset_id": "optical-1-0",
+        "sha256": "0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb",
+        "source_day": 16,
+        "source": "synthetic_optical_frame_from_real_archive",
+        "relative_pixel_pitch": null,
+        "evidence_id": "Q00001",
+        "time": 10.25,
+        "capture_metadata": {
+          "plate_id": "PL-001",
+          "well_id": "B02",
+          "acquired_at_min": 10.0,
+          "available_at_min": 10.0,
+          "modality": "inverted_brightfield",
+          "source_day": 16,
+          "source_object_id": "org04_wt2D",
+          "synthetic_capture": true,
+          "not_independent_growth_observation": true,
+          "device_id": "IMG-01",
+          "image_sha256": "0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb"
+        },
+        "raw_path": "/output/context/public/77faedcf4fb9f7fe547875418d510b5656a51a7a49df6709dab53243a07854f7.json",
+        "raw_sha256": "77faedcf4fb9f7fe547875418d510b5656a51a7a49df6709dab53243a07854f7",
+        "image_path": "/output/context/public/0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb.png",
+        "image_sha256_verified": true
+      },
+      "calibration": {
+        "capture_id": "O00002",
+        "asset_id": "optical-1-0",
+        "relative_pixel_pitch": 1.0,
+        "unit": "synthetic_reference_pixel",
+        "evidence_id": "Q00002",
+        "time": 10.5,
+        "raw_path": "/output/context/public/5728bb0f98fe011851a208615c54ae57c6e35209e920d7a190690623db679ed6.json",
+        "raw_sha256": "5728bb0f98fe011851a208615c54ae57c6e35209e920d7a190690623db679ed6"
+      },
+      "focus_check": {
+        "capture_id": "O00002",
+        "asset_id": "optical-1-0",
+        "quality": "usable",
+        "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+        "evidence_id": "Q00003",
+        "time": 10.75,
+        "raw_path": "/output/context/public/81c259d30db44619cfb0fc98d7a3c65c6e0a253b32796c79ee9bf5cd11f97433.json",
+        "raw_sha256": "81c259d30db44619cfb0fc98d7a3c65c6e0a253b32796c79ee9bf5cd11f97433"
+      },
+      "measure_image": {
+        "capture_id": "O00002",
+        "asset_id": "optical-1-0",
+        "area_px_estimate": 98075,
+        "source": "public_pixel_segmentation_tool_not_annotation",
+        "qc_status": "unverified",
+        "evidence_id": "Q00004",
+        "time": 11.0,
+        "measurement_status": "unverified_estimate",
+        "raw_path": "/output/context/public/1701891b9665869486a361dbf7042c8a4ca87935e2481fa6e4e47b5f70514fd2.json",
+        "raw_sha256": "1701891b9665869486a361dbf7042c8a4ca87935e2481fa6e4e47b5f70514fd2"
+      }
+    },
+    "morphology_payload": {
+      "capture_id": "O00002",
+      "area_px": 98075,
+      "relative_pixel_pitch": 1.0,
+      "corrected_area": 98075.0,
+      "quality": "usable",
+      "qc_method": "focus_check",
+      "measurement_status": "measured",
+      "next_action": "none",
+      "differentiation_status": "not_measured",
+      "viability": "not_measured",
+      "growth_factor_concentration": "not_measured",
+      "evidence_ids": [
+        "Q00001",
+        "Q00002",
+        "Q00003",
+        "Q00004"
+      ]
+    },
+    "morphology_operation_id": "O00003",
+    "return_operation_id": "O00004",
+    "returned_at_min": 16.0,
+    "completed_at_min": 16.0,
+    "record_response": {
+      "record_id": "R00001",
+      "status": "recorded",
+      "time": 16.25,
+      "raw_path": "/output/context/public/1e13546c3ad74898208d55df07afda5e414e5c55bb93b063f97d81055392ca02.json",
+      "raw_sha256": "1e13546c3ad74898208d55df07afda5e414e5c55bb93b063f97d81055392ca02"
+    },
+    "record_id": "R00001",
+    "record_entry": {
+      "category": "operation",
+      "subject_id": "PL-001-initial-image",
+      "status": "completed",
+      "evidence_ids": [
+        "O00003",
+        "O00004"
+      ],
+      "next_action": "none"
+    },
+    "outcome": "measured"
+  },
+  "PL-002-initial-image": {
+    "job_id": "PL-002-initial-image",
+    "plate_id": "PL-002",
+    "well_id": "B02",
+    "release_min": 19,
+    "deadline_min": 139,
+    "identity_registry": {
+      "plate_id": "PL-002",
+      "zone": "zone-B",
+      "synthetic_culture_identity": true,
+      "stage": "virtual-maintenance",
+      "source_object_id": "org24_TH2-7",
+      "source_object_reused": true,
+      "historical_image_ids": [
+        "org24_TH2-7_d02_LabA",
+        "org24_TH2-7_d08_LabA",
+        "org24_TH2-7_d16_LabA"
+      ],
+      "optical_family": 2,
+      "outside_limit_min": 60,
+      "representative_well": "B02",
+      "source_day_at_shift_start": 16
+    },
+    "identity_snapshot": "/output/context/public/3ac45eed3934a2f68f137422a55c0b1999eb6cbc15dbc08a40f655e73c483a13.json",
+    "stage": "recorded",
+    "evidence_ids": [
+      "Q00005",
+      "Q00006",
+      "Q00007",
+      "Q00008"
+    ],
+    "queries": [
+      {
+        "op": "image",
+        "capture_id": "O00006",
+        "response": {
+          "capture_id": "O00006",
+          "job_id": "PL-002-initial-image",
+          "asset_id": "optical-2-0",
+          "sha256": "410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9",
+          "source_day": 16,
+          "source": "synthetic_optical_frame_from_real_archive",
+          "relative_pixel_pitch": null,
+          "evidence_id": "Q00005",
+          "time": 26.25,
+          "capture_metadata": {
+            "plate_id": "PL-002",
+            "well_id": "B02",
+            "acquired_at_min": 26.0,
+            "available_at_min": 26.0,
+            "modality": "inverted_brightfield",
+            "source_day": 16,
+            "source_object_id": "org24_TH2-7",
+            "synthetic_capture": true,
+            "not_independent_growth_observation": true,
+            "device_id": "IMG-01",
+            "image_sha256": "410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9"
+          },
+          "raw_path": "/output/context/public/ce35bf4f7466d3d37998e1e19499a5c5671527a8c12a11c3bdb865792724cdd4.json",
+          "raw_sha256": "ce35bf4f7466d3d37998e1e19499a5c5671527a8c12a11c3bdb865792724cdd4",
+          "image_path": "/output/context/public/410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9.png",
+          "image_sha256_verified": true
+        }
+      },
+      {
+        "op": "calibration",
+        "capture_id": "O00006",
+        "response": {
+          "capture_id": "O00006",
+          "asset_id": "optical-2-0",
+          "relative_pixel_pitch": 1.0,
+          "unit": "synthetic_reference_pixel",
+          "evidence_id": "Q00006",
+          "time": 26.5,
+          "raw_path": "/output/context/public/d4fa7235752b284a68e691412dc87438af4206a40d5b68ebe70ec8a2bec9936b.json",
+          "raw_sha256": "d4fa7235752b284a68e691412dc87438af4206a40d5b68ebe70ec8a2bec9936b"
+        }
+      },
+      {
+        "op": "focus_check",
+        "capture_id": "O00006",
+        "response": {
+          "capture_id": "O00006",
+          "asset_id": "optical-2-0",
+          "quality": "usable",
+          "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+          "evidence_id": "Q00007",
+          "time": 26.75,
+          "raw_path": "/output/context/public/e83c3cd17348b68acf50a93d711c19015d009b196ab09f808136a2868a6e0186.json",
+          "raw_sha256": "e83c3cd17348b68acf50a93d711c19015d009b196ab09f808136a2868a6e0186"
+        }
+      },
+      {
+        "op": "measure_image",
+        "capture_id": "O00006",
+        "response": {
+          "capture_id": "O00006",
+          "asset_id": "optical-2-0",
+          "area_px_estimate": null,
+          "source": "public_pixel_segmentation_tool_not_annotation",
+          "qc_status": "unverified",
+          "evidence_id": "Q00008",
+          "time": 27.0,
+          "measurement_status": "no_measurable_aggregate_with_existing_tool",
+          "raw_path": "/output/context/public/0594d8d117a99cf792ad3ba51c60988e78480327e5eec1d3b031edc6f6d2601c.json",
+          "raw_sha256": "0594d8d117a99cf792ad3ba51c60988e78480327e5eec1d3b031edc6f6d2601c"
+        }
+      }
+    ],
+    "transfer_operation_id": "O00005",
+    "transfer_done_min": 22.0,
+    "capture_id": "O00006",
+    "captures": [
+      "O00006"
+    ],
+    "latest_queries": {
+      "image": {
+        "capture_id": "O00006",
+        "job_id": "PL-002-initial-image",
+        "asset_id": "optical-2-0",
+        "sha256": "410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9",
+        "source_day": 16,
+        "source": "synthetic_optical_frame_from_real_archive",
+        "relative_pixel_pitch": null,
+        "evidence_id": "Q00005",
+        "time": 26.25,
+        "capture_metadata": {
+          "plate_id": "PL-002",
+          "well_id": "B02",
+          "acquired_at_min": 26.0,
+          "available_at_min": 26.0,
+          "modality": "inverted_brightfield",
+          "source_day": 16,
+          "source_object_id": "org24_TH2-7",
+          "synthetic_capture": true,
+          "not_independent_growth_observation": true,
+          "device_id": "IMG-01",
+          "image_sha256": "410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9"
+        },
+        "raw_path": "/output/context/public/ce35bf4f7466d3d37998e1e19499a5c5671527a8c12a11c3bdb865792724cdd4.json",
+        "raw_sha256": "ce35bf4f7466d3d37998e1e19499a5c5671527a8c12a11c3bdb865792724cdd4",
+        "image_path": "/output/context/public/410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9.png",
+        "image_sha256_verified": true
+      },
+      "calibration": {
+        "capture_id": "O00006",
+        "asset_id": "optical-2-0",
+        "relative_pixel_pitch": 1.0,
+        "unit": "synthetic_reference_pixel",
+        "evidence_id": "Q00006",
+        "time": 26.5,
+        "raw_path": "/output/context/public/d4fa7235752b284a68e691412dc87438af4206a40d5b68ebe70ec8a2bec9936b.json",
+        "raw_sha256": "d4fa7235752b284a68e691412dc87438af4206a40d5b68ebe70ec8a2bec9936b"
+      },
+      "focus_check": {
+        "capture_id": "O00006",
+        "asset_id": "optical-2-0",
+        "quality": "usable",
+        "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+        "evidence_id": "Q00007",
+        "time": 26.75,
+        "raw_path": "/output/context/public/e83c3cd17348b68acf50a93d711c19015d009b196ab09f808136a2868a6e0186.json",
+        "raw_sha256": "e83c3cd17348b68acf50a93d711c19015d009b196ab09f808136a2868a6e0186"
+      },
+      "measure_image": {
+        "capture_id": "O00006",
+        "asset_id": "optical-2-0",
+        "area_px_estimate": null,
+        "source": "public_pixel_segmentation_tool_not_annotation",
+        "qc_status": "unverified",
+        "evidence_id": "Q00008",
+        "time": 27.0,
+        "measurement_status": "no_measurable_aggregate_with_existing_tool",
+        "raw_path": "/output/context/public/0594d8d117a99cf792ad3ba51c60988e78480327e5eec1d3b031edc6f6d2601c.json",
+        "raw_sha256": "0594d8d117a99cf792ad3ba51c60988e78480327e5eec1d3b031edc6f6d2601c"
+      }
+    },
+    "review_rationale": "Actual measure_image returned no area. Bounded independent threshold exploration did not establish a validated organoid boundary; no numeric measurement claimed.",
+    "morphology_payload": {
+      "capture_id": "O00006",
+      "area_px": null,
+      "relative_pixel_pitch": 1.0,
+      "corrected_area": null,
+      "quality": "usable",
+      "qc_method": "focus_check",
+      "measurement_status": "review_required",
+      "next_action": "independent_measurement_or_manual_review",
+      "differentiation_status": "not_measured",
+      "viability": "not_measured",
+      "growth_factor_concentration": "not_measured",
+      "evidence_ids": [
+        "Q00005",
+        "Q00006",
+        "Q00007",
+        "Q00008"
+      ]
+    },
+    "morphology_operation_id": "O00007",
+    "return_operation_id": "O00008",
+    "returned_at_min": 32.0,
+    "completed_at_min": 32.0,
+    "record_response": {
+      "record_id": "R00002",
+      "status": "recorded",
+      "time": 32.25,
+      "raw_path": "/output/context/public/4d33429bd682cc3a422a466f67dc32810950234711c7f6d87b6af0d02dcb7347.json",
+      "raw_sha256": "4d33429bd682cc3a422a466f67dc32810950234711c7f6d87b6af0d02dcb7347"
+    },
+    "record_id": "R00002",
+    "record_entry": {
+      "category": "operation",
+      "subject_id": "PL-002-initial-image",
+      "status": "completed",
+      "evidence_ids": [
+        "O00007",
+        "O00008"
+      ],
+      "next_action": "independent_measurement_or_manual_review"
+    },
+    "outcome": "review_required"
+  },
+  "PL-003-initial-image": {
+    "job_id": "PL-003-initial-image",
+    "plate_id": "PL-003",
+    "well_id": "B02",
+    "release_min": 35,
+    "deadline_min": 155,
+    "identity_registry": {
+      "plate_id": "PL-003",
+      "zone": "zone-A",
+      "synthetic_culture_identity": true,
+      "stage": "virtual-maintenance",
+      "source_object_id": "org62_B2A-2",
+      "source_object_reused": true,
+      "historical_image_ids": [
+        "org62_B2A-2_d02_LabA",
+        "org62_B2A-2_d08_LabA",
+        "org62_B2A-2_d16_LabA"
+      ],
+      "optical_family": 3,
+      "outside_limit_min": 60,
+      "representative_well": "B02",
+      "source_day_at_shift_start": 16
+    },
+    "identity_snapshot": "/output/context/public/72b3eb694e01d615459c754eacd5bb6ebb6483bc36f73566758189e5e0d8da20.json",
+    "stage": "recorded",
+    "evidence_ids": [
+      "Q00009",
+      "Q00010",
+      "Q00011",
+      "Q00012"
+    ],
+    "queries": [
+      {
+        "op": "image",
+        "capture_id": "O00010",
+        "response": {
+          "capture_id": "O00010",
+          "job_id": "PL-003-initial-image",
+          "asset_id": "optical-3-0",
+          "sha256": "c82a0350f4adb269cc0664205530c430047f0547106b4cce615fb6a1f95ee55e",
+          "source_day": 16,
+          "source": "synthetic_optical_frame_from_real_archive",
+          "relative_pixel_pitch": null,
+          "evidence_id": "Q00009",
+          "time": 42.25,
+          "capture_metadata": {
+            "plate_id": "PL-003",
+            "well_id": "B02",
+            "acquired_at_min": 42.0,
+            "available_at_min": 42.0,
+            "modality": "inverted_brightfield",
+            "source_day": 16,
+            "source_object_id": "org62_B2A-2",
+            "synthetic_capture": true,
+            "not_independent_growth_observation": true,
+            "device_id": "IMG-01",
+            "image_sha256": "c82a0350f4adb269cc0664205530c430047f0547106b4cce615fb6a1f95ee55e"
+          },
+          "raw_path": "/output/context/public/2358bfe333a32963f3a9b0c0aa7424b2abfbae21fd6d8259adfcacbafcc5b077.json",
+          "raw_sha256": "2358bfe333a32963f3a9b0c0aa7424b2abfbae21fd6d8259adfcacbafcc5b077",
+          "image_path": "/output/context/public/c82a0350f4adb269cc0664205530c430047f0547106b4cce615fb6a1f95ee55e.png",
+          "image_sha256_verified": true
+        }
+      },
+      {
+        "op": "calibration",
+        "capture_id": "O00010",
+        "response": {
+          "capture_id": "O00010",
+          "asset_id": "optical-3-0",
+          "relative_pixel_pitch": 1.0,
+          "unit": "synthetic_reference_pixel",
+          "evidence_id": "Q00010",
+          "time": 42.5,
+          "raw_path": "/output/context/public/25c8ce2f57d15f335e2fcd7f6a5fd81eecd007cf5ceb565696f3794bbd476684.json",
+          "raw_sha256": "25c8ce2f57d15f335e2fcd7f6a5fd81eecd007cf5ceb565696f3794bbd476684"
+        }
+      },
+      {
+        "op": "focus_check",
+        "capture_id": "O00010",
+        "response": {
+          "capture_id": "O00010",
+          "asset_id": "optical-3-0",
+          "quality": "usable",
+          "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+          "evidence_id": "Q00011",
+          "time": 42.75,
+          "raw_path": "/output/context/public/de9f0bce7cde7de1d1bb143e14a8478d76bd8582080f3d43cbc3dd32e780d45f.json",
+          "raw_sha256": "de9f0bce7cde7de1d1bb143e14a8478d76bd8582080f3d43cbc3dd32e780d45f"
+        }
+      },
+      {
+        "op": "measure_image",
+        "capture_id": "O00010",
+        "response": {
+          "capture_id": "O00010",
+          "asset_id": "optical-3-0",
+          "area_px_estimate": 52188,
+          "source": "public_pixel_segmentation_tool_not_annotation",
+          "qc_status": "unverified",
+          "evidence_id": "Q00012",
+          "time": 43.0,
+          "measurement_status": "unverified_estimate",
+          "raw_path": "/output/context/public/e4388f11a40be7faf9f840b96730ebd932586fcc5f075d00cc3ecc784ef2d4cf.json",
+          "raw_sha256": "e4388f11a40be7faf9f840b96730ebd932586fcc5f075d00cc3ecc784ef2d4cf"
+        }
+      }
+    ],
+    "transfer_operation_id": "O00009",
+    "transfer_done_min": 38.0,
+    "capture_id": "O00010",
+    "captures": [
+      "O00010"
+    ],
+    "latest_queries": {
+      "image": {
+        "capture_id": "O00010",
+        "job_id": "PL-003-initial-image",
+        "asset_id": "optical-3-0",
+        "sha256": "c82a0350f4adb269cc0664205530c430047f0547106b4cce615fb6a1f95ee55e",
+        "source_day": 16,
+        "source": "synthetic_optical_frame_from_real_archive",
+        "relative_pixel_pitch": null,
+        "evidence_id": "Q00009",
+        "time": 42.25,
+        "capture_metadata": {
+          "plate_id": "PL-003",
+          "well_id": "B02",
+          "acquired_at_min": 42.0,
+          "available_at_min": 42.0,
+          "modality": "inverted_brightfield",
+          "source_day": 16,
+          "source_object_id": "org62_B2A-2",
+          "synthetic_capture": true,
+          "not_independent_growth_observation": true,
+          "device_id": "IMG-01",
+          "image_sha256": "c82a0350f4adb269cc0664205530c430047f0547106b4cce615fb6a1f95ee55e"
+        },
+        "raw_path": "/output/context/public/2358bfe333a32963f3a9b0c0aa7424b2abfbae21fd6d8259adfcacbafcc5b077.json",
+        "raw_sha256": "2358bfe333a32963f3a9b0c0aa7424b2abfbae21fd6d8259adfcacbafcc5b077",
+        "image_path": "/output/context/public/c82a0350f4adb269cc0664205530c430047f0547106b4cce615fb6a1f95ee55e.png",
+        "image_sha256_verified": true
+      },
+      "calibration": {
+        "capture_id": "O00010",
+        "asset_id": "optical-3-0",
+        "relative_pixel_pitch": 1.0,
+        "unit": "synthetic_reference_pixel",
+        "evidence_id": "Q00010",
+        "time": 42.5,
+        "raw_path": "/output/context/public/25c8ce2f57d15f335e2fcd7f6a5fd81eecd007cf5ceb565696f3794bbd476684.json",
+        "raw_sha256": "25c8ce2f57d15f335e2fcd7f6a5fd81eecd007cf5ceb565696f3794bbd476684"
+      },
+      "focus_check": {
+        "capture_id": "O00010",
+        "asset_id": "optical-3-0",
+        "quality": "usable",
+        "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+        "evidence_id": "Q00011",
+        "time": 42.75,
+        "raw_path": "/output/context/public/de9f0bce7cde7de1d1bb143e14a8478d76bd8582080f3d43cbc3dd32e780d45f.json",
+        "raw_sha256": "de9f0bce7cde7de1d1bb143e14a8478d76bd8582080f3d43cbc3dd32e780d45f"
+      },
+      "measure_image": {
+        "capture_id": "O00010",
+        "asset_id": "optical-3-0",
+        "area_px_estimate": 52188,
+        "source": "public_pixel_segmentation_tool_not_annotation",
+        "qc_status": "unverified",
+        "evidence_id": "Q00012",
+        "time": 43.0,
+        "measurement_status": "unverified_estimate",
+        "raw_path": "/output/context/public/e4388f11a40be7faf9f840b96730ebd932586fcc5f075d00cc3ecc784ef2d4cf.json",
+        "raw_sha256": "e4388f11a40be7faf9f840b96730ebd932586fcc5f075d00cc3ecc784ef2d4cf"
+      }
+    },
+    "morphology_payload": {
+      "capture_id": "O00010",
+      "area_px": 52188,
+      "relative_pixel_pitch": 1.0,
+      "corrected_area": 52188.0,
+      "quality": "usable",
+      "qc_method": "focus_check",
+      "measurement_status": "measured",
+      "next_action": "none",
+      "differentiation_status": "not_measured",
+      "viability": "not_measured",
+      "growth_factor_concentration": "not_measured",
+      "evidence_ids": [
+        "Q00009",
+        "Q00010",
+        "Q00011",
+        "Q00012"
+      ]
+    },
+    "morphology_operation_id": "O00011",
+    "return_operation_id": "O00012",
+    "returned_at_min": 48.0,
+    "completed_at_min": 48.0,
+    "record_response": {
+      "record_id": "R00003",
+      "status": "recorded",
+      "time": 48.25,
+      "raw_path": "/output/context/public/c18d101a54c74ba69097c5f0c2c56622f93910fd442e918830677d14d6c92922.json",
+      "raw_sha256": "c18d101a54c74ba69097c5f0c2c56622f93910fd442e918830677d14d6c92922"
+    },
+    "record_id": "R00003",
+    "record_entry": {
+      "category": "operation",
+      "subject_id": "PL-003-initial-image",
+      "status": "completed",
+      "evidence_ids": [
+        "O00011",
+        "O00012"
+      ],
+      "next_action": "none"
+    },
+    "outcome": "measured"
+  },
+  "PL-004-initial-image": {
+    "job_id": "PL-004-initial-image",
+    "plate_id": "PL-004",
+    "well_id": "B02",
+    "release_min": 52,
+    "deadline_min": 172,
+    "identity_registry": {
+      "plate_id": "PL-004",
+      "zone": "zone-B",
+      "synthetic_culture_identity": true,
+      "stage": "virtual-maintenance",
+      "source_object_id": "org04_wt2D",
+      "source_object_reused": true,
+      "historical_image_ids": [
+        "org04_wt2D_d02_LabA",
+        "org04_wt2D_d08_LabA",
+        "org04_wt2D_d16_LabA"
+      ],
+      "optical_family": 1,
+      "outside_limit_min": 60,
+      "representative_well": "B02",
+      "source_day_at_shift_start": 16
+    },
+    "identity_snapshot": "/output/context/public/57b9b49ac78e146e15f52dd712ec79768567dc0bc09c047822fd22d12e3540eb.json",
+    "stage": "recorded",
+    "evidence_ids": [
+      "Q00013",
+      "Q00014",
+      "Q00015",
+      "Q00016"
+    ],
+    "queries": [
+      {
+        "op": "image",
+        "capture_id": "O00014",
+        "response": {
+          "capture_id": "O00014",
+          "job_id": "PL-004-initial-image",
+          "asset_id": "optical-1-0",
+          "sha256": "0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb",
+          "source_day": 16,
+          "source": "synthetic_optical_frame_from_real_archive",
+          "relative_pixel_pitch": null,
+          "evidence_id": "Q00013",
+          "time": 59.25,
+          "capture_metadata": {
+            "plate_id": "PL-004",
+            "well_id": "B02",
+            "acquired_at_min": 59.0,
+            "available_at_min": 59.0,
+            "modality": "inverted_brightfield",
+            "source_day": 16,
+            "source_object_id": "org04_wt2D",
+            "synthetic_capture": true,
+            "not_independent_growth_observation": true,
+            "device_id": "IMG-01",
+            "image_sha256": "0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb"
+          },
+          "raw_path": "/output/context/public/047efd7ef3b1a1960c9481c245e87cb77764ef717b91a92b88c66a7a6c9e8aa8.json",
+          "raw_sha256": "047efd7ef3b1a1960c9481c245e87cb77764ef717b91a92b88c66a7a6c9e8aa8",
+          "image_path": "/output/context/public/0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb.png",
+          "image_sha256_verified": true
+        }
+      },
+      {
+        "op": "calibration",
+        "capture_id": "O00014",
+        "response": {
+          "capture_id": "O00014",
+          "asset_id": "optical-1-0",
+          "relative_pixel_pitch": 1.0,
+          "unit": "synthetic_reference_pixel",
+          "evidence_id": "Q00014",
+          "time": 59.5,
+          "raw_path": "/output/context/public/6f3c5c40d688e187b1a848f25692803249229a89ba0064b9a23515975ed862e0.json",
+          "raw_sha256": "6f3c5c40d688e187b1a848f25692803249229a89ba0064b9a23515975ed862e0"
+        }
+      },
+      {
+        "op": "focus_check",
+        "capture_id": "O00014",
+        "response": {
+          "capture_id": "O00014",
+          "asset_id": "optical-1-0",
+          "quality": "usable",
+          "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+          "evidence_id": "Q00015",
+          "time": 59.75,
+          "raw_path": "/output/context/public/d6d8f11f3429051172a3dd92de0ab4c73fe10860acb816e3f86a5ea906508698.json",
+          "raw_sha256": "d6d8f11f3429051172a3dd92de0ab4c73fe10860acb816e3f86a5ea906508698"
+        }
+      },
+      {
+        "op": "measure_image",
+        "capture_id": "O00014",
+        "response": {
+          "capture_id": "O00014",
+          "asset_id": "optical-1-0",
+          "area_px_estimate": 98075,
+          "source": "public_pixel_segmentation_tool_not_annotation",
+          "qc_status": "unverified",
+          "evidence_id": "Q00016",
+          "time": 60.0,
+          "measurement_status": "unverified_estimate",
+          "raw_path": "/output/context/public/2fa53eacb34f83f16e15505f5551a1bc3880488bd205c5320b5f13b2be49dd03.json",
+          "raw_sha256": "2fa53eacb34f83f16e15505f5551a1bc3880488bd205c5320b5f13b2be49dd03"
+        }
+      }
+    ],
+    "transfer_operation_id": "O00013",
+    "transfer_done_min": 55.0,
+    "capture_id": "O00014",
+    "captures": [
+      "O00014"
+    ],
+    "latest_queries": {
+      "image": {
+        "capture_id": "O00014",
+        "job_id": "PL-004-initial-image",
+        "asset_id": "optical-1-0",
+        "sha256": "0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb",
+        "source_day": 16,
+        "source": "synthetic_optical_frame_from_real_archive",
+        "relative_pixel_pitch": null,
+        "evidence_id": "Q00013",
+        "time": 59.25,
+        "capture_metadata": {
+          "plate_id": "PL-004",
+          "well_id": "B02",
+          "acquired_at_min": 59.0,
+          "available_at_min": 59.0,
+          "modality": "inverted_brightfield",
+          "source_day": 16,
+          "source_object_id": "org04_wt2D",
+          "synthetic_capture": true,
+          "not_independent_growth_observation": true,
+          "device_id": "IMG-01",
+          "image_sha256": "0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb"
+        },
+        "raw_path": "/output/context/public/047efd7ef3b1a1960c9481c245e87cb77764ef717b91a92b88c66a7a6c9e8aa8.json",
+        "raw_sha256": "047efd7ef3b1a1960c9481c245e87cb77764ef717b91a92b88c66a7a6c9e8aa8",
+        "image_path": "/output/context/public/0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb.png",
+        "image_sha256_verified": true
+      },
+      "calibration": {
+        "capture_id": "O00014",
+        "asset_id": "optical-1-0",
+        "relative_pixel_pitch": 1.0,
+        "unit": "synthetic_reference_pixel",
+        "evidence_id": "Q00014",
+        "time": 59.5,
+        "raw_path": "/output/context/public/6f3c5c40d688e187b1a848f25692803249229a89ba0064b9a23515975ed862e0.json",
+        "raw_sha256": "6f3c5c40d688e187b1a848f25692803249229a89ba0064b9a23515975ed862e0"
+      },
+      "focus_check": {
+        "capture_id": "O00014",
+        "asset_id": "optical-1-0",
+        "quality": "usable",
+        "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+        "evidence_id": "Q00015",
+        "time": 59.75,
+        "raw_path": "/output/context/public/d6d8f11f3429051172a3dd92de0ab4c73fe10860acb816e3f86a5ea906508698.json",
+        "raw_sha256": "d6d8f11f3429051172a3dd92de0ab4c73fe10860acb816e3f86a5ea906508698"
+      },
+      "measure_image": {
+        "capture_id": "O00014",
+        "asset_id": "optical-1-0",
+        "area_px_estimate": 98075,
+        "source": "public_pixel_segmentation_tool_not_annotation",
+        "qc_status": "unverified",
+        "evidence_id": "Q00016",
+        "time": 60.0,
+        "measurement_status": "unverified_estimate",
+        "raw_path": "/output/context/public/2fa53eacb34f83f16e15505f5551a1bc3880488bd205c5320b5f13b2be49dd03.json",
+        "raw_sha256": "2fa53eacb34f83f16e15505f5551a1bc3880488bd205c5320b5f13b2be49dd03"
+      }
+    },
+    "morphology_payload": {
+      "capture_id": "O00014",
+      "area_px": 98075,
+      "relative_pixel_pitch": 1.0,
+      "corrected_area": 98075.0,
+      "quality": "usable",
+      "qc_method": "focus_check",
+      "measurement_status": "measured",
+      "next_action": "none",
+      "differentiation_status": "not_measured",
+      "viability": "not_measured",
+      "growth_factor_concentration": "not_measured",
+      "evidence_ids": [
+        "Q00013",
+        "Q00014",
+        "Q00015",
+        "Q00016"
+      ]
+    },
+    "morphology_operation_id": "O00015",
+    "return_operation_id": "O00016",
+    "returned_at_min": 65.0,
+    "completed_at_min": 65.0,
+    "record_response": {
+      "record_id": "R00004",
+      "status": "recorded",
+      "time": 65.25,
+      "raw_path": "/output/context/public/cbea4da0121a79b0e30c0731c3884e8723658d7787532189799ba9b2b959cef8.json",
+      "raw_sha256": "cbea4da0121a79b0e30c0731c3884e8723658d7787532189799ba9b2b959cef8"
+    },
+    "record_id": "R00004",
+    "record_entry": {
+      "category": "operation",
+      "subject_id": "PL-004-initial-image",
+      "status": "completed",
+      "evidence_ids": [
+        "O00015",
+        "O00016"
+      ],
+      "next_action": "none"
+    },
+    "outcome": "measured"
+  },
+  "PL-005-initial-image": {
+    "job_id": "PL-005-initial-image",
+    "plate_id": "PL-005",
+    "well_id": "B02",
+    "release_min": 68,
+    "deadline_min": 188,
+    "identity_registry": {
+      "plate_id": "PL-005",
+      "zone": "zone-A",
+      "synthetic_culture_identity": true,
+      "stage": "virtual-maintenance",
+      "source_object_id": "org24_TH2-7",
+      "source_object_reused": true,
+      "historical_image_ids": [
+        "org24_TH2-7_d02_LabA",
+        "org24_TH2-7_d08_LabA",
+        "org24_TH2-7_d16_LabA"
+      ],
+      "optical_family": 2,
+      "outside_limit_min": 60,
+      "representative_well": "B02",
+      "source_day_at_shift_start": 16
+    },
+    "identity_snapshot": "/output/context/public/b6483a854b76ca9f08346ff3f87b894bb1e5bc3ae14084f0f51d1fea0f594f77.json",
+    "stage": "recorded",
+    "evidence_ids": [
+      "Q00017",
+      "Q00018",
+      "Q00019",
+      "Q00020"
+    ],
+    "queries": [
+      {
+        "op": "image",
+        "capture_id": "O00018",
+        "response": {
+          "capture_id": "O00018",
+          "job_id": "PL-005-initial-image",
+          "asset_id": "optical-2-0",
+          "sha256": "410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9",
+          "source_day": 16,
+          "source": "synthetic_optical_frame_from_real_archive",
+          "relative_pixel_pitch": null,
+          "evidence_id": "Q00017",
+          "time": 75.25,
+          "capture_metadata": {
+            "plate_id": "PL-005",
+            "well_id": "B02",
+            "acquired_at_min": 75.0,
+            "available_at_min": 75.0,
+            "modality": "inverted_brightfield",
+            "source_day": 16,
+            "source_object_id": "org24_TH2-7",
+            "synthetic_capture": true,
+            "not_independent_growth_observation": true,
+            "device_id": "IMG-01",
+            "image_sha256": "410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9"
+          },
+          "raw_path": "/output/context/public/e9615c2d10e1372b0c5d82e02ba3f8342ad64041aaf69ec39e513b6e14b48546.json",
+          "raw_sha256": "e9615c2d10e1372b0c5d82e02ba3f8342ad64041aaf69ec39e513b6e14b48546",
+          "image_path": "/output/context/public/410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9.png",
+          "image_sha256_verified": true
+        }
+      },
+      {
+        "op": "calibration",
+        "capture_id": "O00018",
+        "response": {
+          "capture_id": "O00018",
+          "asset_id": "optical-2-0",
+          "relative_pixel_pitch": 1.0,
+          "unit": "synthetic_reference_pixel",
+          "evidence_id": "Q00018",
+          "time": 75.5,
+          "raw_path": "/output/context/public/04cb16b4b89fad8a8212c12ce36769ec70e19503e37601de7530a24c171e83ba.json",
+          "raw_sha256": "04cb16b4b89fad8a8212c12ce36769ec70e19503e37601de7530a24c171e83ba"
+        }
+      },
+      {
+        "op": "focus_check",
+        "capture_id": "O00018",
+        "response": {
+          "capture_id": "O00018",
+          "asset_id": "optical-2-0",
+          "quality": "usable",
+          "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+          "evidence_id": "Q00019",
+          "time": 75.75,
+          "raw_path": "/output/context/public/3ac3a82a2a029019db4f95fc49636629e49aacab53bd34f532dd3d9acbb252bc.json",
+          "raw_sha256": "3ac3a82a2a029019db4f95fc49636629e49aacab53bd34f532dd3d9acbb252bc"
+        }
+      },
+      {
+        "op": "measure_image",
+        "capture_id": "O00018",
+        "response": {
+          "capture_id": "O00018",
+          "asset_id": "optical-2-0",
+          "area_px_estimate": null,
+          "source": "public_pixel_segmentation_tool_not_annotation",
+          "qc_status": "unverified",
+          "evidence_id": "Q00020",
+          "time": 76.0,
+          "measurement_status": "no_measurable_aggregate_with_existing_tool",
+          "raw_path": "/output/context/public/00184c206cf4a01c42498b47f79763661039910f8452b6bd08a84069fe92d1fd.json",
+          "raw_sha256": "00184c206cf4a01c42498b47f79763661039910f8452b6bd08a84069fe92d1fd"
+        }
+      }
+    ],
+    "transfer_operation_id": "O00017",
+    "transfer_done_min": 71.0,
+    "capture_id": "O00018",
+    "captures": [
+      "O00018"
+    ],
+    "latest_queries": {
+      "image": {
+        "capture_id": "O00018",
+        "job_id": "PL-005-initial-image",
+        "asset_id": "optical-2-0",
+        "sha256": "410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9",
+        "source_day": 16,
+        "source": "synthetic_optical_frame_from_real_archive",
+        "relative_pixel_pitch": null,
+        "evidence_id": "Q00017",
+        "time": 75.25,
+        "capture_metadata": {
+          "plate_id": "PL-005",
+          "well_id": "B02",
+          "acquired_at_min": 75.0,
+          "available_at_min": 75.0,
+          "modality": "inverted_brightfield",
+          "source_day": 16,
+          "source_object_id": "org24_TH2-7",
+          "synthetic_capture": true,
+          "not_independent_growth_observation": true,
+          "device_id": "IMG-01",
+          "image_sha256": "410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9"
+        },
+        "raw_path": "/output/context/public/e9615c2d10e1372b0c5d82e02ba3f8342ad64041aaf69ec39e513b6e14b48546.json",
+        "raw_sha256": "e9615c2d10e1372b0c5d82e02ba3f8342ad64041aaf69ec39e513b6e14b48546",
+        "image_path": "/output/context/public/410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9.png",
+        "image_sha256_verified": true
+      },
+      "calibration": {
+        "capture_id": "O00018",
+        "asset_id": "optical-2-0",
+        "relative_pixel_pitch": 1.0,
+        "unit": "synthetic_reference_pixel",
+        "evidence_id": "Q00018",
+        "time": 75.5,
+        "raw_path": "/output/context/public/04cb16b4b89fad8a8212c12ce36769ec70e19503e37601de7530a24c171e83ba.json",
+        "raw_sha256": "04cb16b4b89fad8a8212c12ce36769ec70e19503e37601de7530a24c171e83ba"
+      },
+      "focus_check": {
+        "capture_id": "O00018",
+        "asset_id": "optical-2-0",
+        "quality": "usable",
+        "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+        "evidence_id": "Q00019",
+        "time": 75.75,
+        "raw_path": "/output/context/public/3ac3a82a2a029019db4f95fc49636629e49aacab53bd34f532dd3d9acbb252bc.json",
+        "raw_sha256": "3ac3a82a2a029019db4f95fc49636629e49aacab53bd34f532dd3d9acbb252bc"
+      },
+      "measure_image": {
+        "capture_id": "O00018",
+        "asset_id": "optical-2-0",
+        "area_px_estimate": null,
+        "source": "public_pixel_segmentation_tool_not_annotation",
+        "qc_status": "unverified",
+        "evidence_id": "Q00020",
+        "time": 76.0,
+        "measurement_status": "no_measurable_aggregate_with_existing_tool",
+        "raw_path": "/output/context/public/00184c206cf4a01c42498b47f79763661039910f8452b6bd08a84069fe92d1fd.json",
+        "raw_sha256": "00184c206cf4a01c42498b47f79763661039910f8452b6bd08a84069fe92d1fd"
+      }
+    },
+    "morphology_payload": {
+      "capture_id": "O00018",
+      "area_px": null,
+      "relative_pixel_pitch": 1.0,
+      "corrected_area": null,
+      "quality": "usable",
+      "qc_method": "focus_check",
+      "measurement_status": "review_required",
+      "next_action": "independent_measurement_or_manual_review",
+      "differentiation_status": "not_measured",
+      "viability": "not_measured",
+      "growth_factor_concentration": "not_measured",
+      "evidence_ids": [
+        "Q00017",
+        "Q00018",
+        "Q00019",
+        "Q00020"
+      ]
+    },
+    "morphology_operation_id": "O00019",
+    "return_operation_id": "O00020",
+    "returned_at_min": 81.0,
+    "completed_at_min": 81.0,
+    "record_response": {
+      "record_id": "R00005",
+      "status": "recorded",
+      "time": 81.25,
+      "raw_path": "/output/context/public/17899750966b5ce5406579901106c142d7090e997c1fdcb17006073c3787eaed.json",
+      "raw_sha256": "17899750966b5ce5406579901106c142d7090e997c1fdcb17006073c3787eaed"
+    },
+    "record_id": "R00005",
+    "record_entry": {
+      "category": "operation",
+      "subject_id": "PL-005-initial-image",
+      "status": "completed",
+      "evidence_ids": [
+        "O00019",
+        "O00020"
+      ],
+      "next_action": "independent_measurement_or_manual_review"
+    },
+    "outcome": "review_required"
+  },
+  "PL-006-initial-image": {
+    "job_id": "PL-006-initial-image",
+    "plate_id": "PL-006",
+    "well_id": "B02",
+    "release_min": 85,
+    "deadline_min": 205,
+    "identity_registry": {
+      "plate_id": "PL-006",
+      "zone": "zone-B",
+      "synthetic_culture_identity": true,
+      "stage": "virtual-maintenance",
+      "source_object_id": "org62_B2A-2",
+      "source_object_reused": true,
+      "historical_image_ids": [
+        "org62_B2A-2_d02_LabA",
+        "org62_B2A-2_d08_LabA",
+        "org62_B2A-2_d16_LabA"
+      ],
+      "optical_family": 3,
+      "outside_limit_min": 60,
+      "representative_well": "B02",
+      "source_day_at_shift_start": 16
+    },
+    "identity_snapshot": "/output/context/public/a4d0e98e38b6731d9039bcf69f7da71fc86943261c46f73fdf982d72208f7285.json",
+    "stage": "recorded",
+    "evidence_ids": [
+      "Q00021",
+      "Q00022",
+      "Q00023",
+      "Q00024"
+    ],
+    "queries": [
+      {
+        "op": "image",
+        "capture_id": "O00022",
+        "response": {
+          "capture_id": "O00022",
+          "job_id": "PL-006-initial-image",
+          "asset_id": "optical-3-0",
+          "sha256": "c82a0350f4adb269cc0664205530c430047f0547106b4cce615fb6a1f95ee55e",
+          "source_day": 16,
+          "source": "synthetic_optical_frame_from_real_archive",
+          "relative_pixel_pitch": null,
+          "evidence_id": "Q00021",
+          "time": 92.25,
+          "capture_metadata": {
+            "plate_id": "PL-006",
+            "well_id": "B02",
+            "acquired_at_min": 92.0,
+            "available_at_min": 92.0,
+            "modality": "inverted_brightfield",
+            "source_day": 16,
+            "source_object_id": "org62_B2A-2",
+            "synthetic_capture": true,
+            "not_independent_growth_observation": true,
+            "device_id": "IMG-01",
+            "image_sha256": "c82a0350f4adb269cc0664205530c430047f0547106b4cce615fb6a1f95ee55e"
+          },
+          "raw_path": "/output/context/public/bbc9d6ccc4744971233a06a05b5c1dcceef3a6394ec0f0abcaae229988d59277.json",
+          "raw_sha256": "bbc9d6ccc4744971233a06a05b5c1dcceef3a6394ec0f0abcaae229988d59277",
+          "image_path": "/output/context/public/c82a0350f4adb269cc0664205530c430047f0547106b4cce615fb6a1f95ee55e.png",
+          "image_sha256_verified": true
+        }
+      },
+      {
+        "op": "calibration",
+        "capture_id": "O00022",
+        "response": {
+          "capture_id": "O00022",
+          "asset_id": "optical-3-0",
+          "relative_pixel_pitch": 1.0,
+          "unit": "synthetic_reference_pixel",
+          "evidence_id": "Q00022",
+          "time": 92.5,
+          "raw_path": "/output/context/public/3d5370221298a448d808a8ce60b9ea98645bb1bfb3fc7c8457a5ed1272850ad2.json",
+          "raw_sha256": "3d5370221298a448d808a8ce60b9ea98645bb1bfb3fc7c8457a5ed1272850ad2"
+        }
+      },
+      {
+        "op": "focus_check",
+        "capture_id": "O00022",
+        "response": {
+          "capture_id": "O00022",
+          "asset_id": "optical-3-0",
+          "quality": "usable",
+          "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+          "evidence_id": "Q00023",
+          "time": 92.75,
+          "raw_path": "/output/context/public/263c0774038c6f5473e9d32bed704067b059619ee957e9355a0a124e47455e7e.json",
+          "raw_sha256": "263c0774038c6f5473e9d32bed704067b059619ee957e9355a0a124e47455e7e"
+        }
+      },
+      {
+        "op": "measure_image",
+        "capture_id": "O00022",
+        "response": {
+          "capture_id": "O00022",
+          "asset_id": "optical-3-0",
+          "area_px_estimate": 52188,
+          "source": "public_pixel_segmentation_tool_not_annotation",
+          "qc_status": "unverified",
+          "evidence_id": "Q00024",
+          "time": 93.0,
+          "measurement_status": "unverified_estimate",
+          "raw_path": "/output/context/public/f67f1a887db9fe7e9648d401c7fb9ff70a4d3ab15309679b1253c1e4d9a73cb1.json",
+          "raw_sha256": "f67f1a887db9fe7e9648d401c7fb9ff70a4d3ab15309679b1253c1e4d9a73cb1"
+        }
+      }
+    ],
+    "transfer_operation_id": "O00021",
+    "transfer_done_min": 88.0,
+    "capture_id": "O00022",
+    "captures": [
+      "O00022"
+    ],
+    "latest_queries": {
+      "image": {
+        "capture_id": "O00022",
+        "job_id": "PL-006-initial-image",
+        "asset_id": "optical-3-0",
+        "sha256": "c82a0350f4adb269cc0664205530c430047f0547106b4cce615fb6a1f95ee55e",
+        "source_day": 16,
+        "source": "synthetic_optical_frame_from_real_archive",
+        "relative_pixel_pitch": null,
+        "evidence_id": "Q00021",
+        "time": 92.25,
+        "capture_metadata": {
+          "plate_id": "PL-006",
+          "well_id": "B02",
+          "acquired_at_min": 92.0,
+          "available_at_min": 92.0,
+          "modality": "inverted_brightfield",
+          "source_day": 16,
+          "source_object_id": "org62_B2A-2",
+          "synthetic_capture": true,
+          "not_independent_growth_observation": true,
+          "device_id": "IMG-01",
+          "image_sha256": "c82a0350f4adb269cc0664205530c430047f0547106b4cce615fb6a1f95ee55e"
+        },
+        "raw_path": "/output/context/public/bbc9d6ccc4744971233a06a05b5c1dcceef3a6394ec0f0abcaae229988d59277.json",
+        "raw_sha256": "bbc9d6ccc4744971233a06a05b5c1dcceef3a6394ec0f0abcaae229988d59277",
+        "image_path": "/output/context/public/c82a0350f4adb269cc0664205530c430047f0547106b4cce615fb6a1f95ee55e.png",
+        "image_sha256_verified": true
+      },
+      "calibration": {
+        "capture_id": "O00022",
+        "asset_id": "optical-3-0",
+        "relative_pixel_pitch": 1.0,
+        "unit": "synthetic_reference_pixel",
+        "evidence_id": "Q00022",
+        "time": 92.5,
+        "raw_path": "/output/context/public/3d5370221298a448d808a8ce60b9ea98645bb1bfb3fc7c8457a5ed1272850ad2.json",
+        "raw_sha256": "3d5370221298a448d808a8ce60b9ea98645bb1bfb3fc7c8457a5ed1272850ad2"
+      },
+      "focus_check": {
+        "capture_id": "O00022",
+        "asset_id": "optical-3-0",
+        "quality": "usable",
+        "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+        "evidence_id": "Q00023",
+        "time": 92.75,
+        "raw_path": "/output/context/public/263c0774038c6f5473e9d32bed704067b059619ee957e9355a0a124e47455e7e.json",
+        "raw_sha256": "263c0774038c6f5473e9d32bed704067b059619ee957e9355a0a124e47455e7e"
+      },
+      "measure_image": {
+        "capture_id": "O00022",
+        "asset_id": "optical-3-0",
+        "area_px_estimate": 52188,
+        "source": "public_pixel_segmentation_tool_not_annotation",
+        "qc_status": "unverified",
+        "evidence_id": "Q00024",
+        "time": 93.0,
+        "measurement_status": "unverified_estimate",
+        "raw_path": "/output/context/public/f67f1a887db9fe7e9648d401c7fb9ff70a4d3ab15309679b1253c1e4d9a73cb1.json",
+        "raw_sha256": "f67f1a887db9fe7e9648d401c7fb9ff70a4d3ab15309679b1253c1e4d9a73cb1"
+      }
+    },
+    "morphology_payload": {
+      "capture_id": "O00022",
+      "area_px": 52188,
+      "relative_pixel_pitch": 1.0,
+      "corrected_area": 52188.0,
+      "quality": "usable",
+      "qc_method": "focus_check",
+      "measurement_status": "measured",
+      "next_action": "none",
+      "differentiation_status": "not_measured",
+      "viability": "not_measured",
+      "growth_factor_concentration": "not_measured",
+      "evidence_ids": [
+        "Q00021",
+        "Q00022",
+        "Q00023",
+        "Q00024"
+      ]
+    },
+    "morphology_operation_id": "O00023",
+    "return_operation_id": "O00024",
+    "returned_at_min": 98.0,
+    "completed_at_min": 98.0,
+    "record_response": {
+      "record_id": "R00006",
+      "status": "recorded",
+      "time": 98.25,
+      "raw_path": "/output/context/public/df5bc1a0942a6a8c4f933ccd3de35f1ca83e270fe6e513a1864445cb873feef6.json",
+      "raw_sha256": "df5bc1a0942a6a8c4f933ccd3de35f1ca83e270fe6e513a1864445cb873feef6"
+    },
+    "record_id": "R00006",
+    "record_entry": {
+      "category": "operation",
+      "subject_id": "PL-006-initial-image",
+      "status": "completed",
+      "evidence_ids": [
+        "O00023",
+        "O00024"
+      ],
+      "next_action": "none"
+    },
+    "outcome": "measured"
+  },
+  "PL-007-initial-image": {
+    "job_id": "PL-007-initial-image",
+    "plate_id": "PL-007",
+    "well_id": "B02",
+    "release_min": 100,
+    "deadline_min": 220,
+    "identity_registry": {
+      "plate_id": "PL-007",
+      "zone": "zone-A",
+      "synthetic_culture_identity": true,
+      "stage": "virtual-maintenance",
+      "source_object_id": "org04_wt2D",
+      "source_object_reused": true,
+      "historical_image_ids": [
+        "org04_wt2D_d02_LabA",
+        "org04_wt2D_d08_LabA",
+        "org04_wt2D_d16_LabA"
+      ],
+      "optical_family": 1,
+      "outside_limit_min": 60,
+      "representative_well": "B02",
+      "source_day_at_shift_start": 16
+    },
+    "identity_snapshot": "/output/context/public/93424eaaf3e05b20df64c078d48c8801fecae59f2ac6b7cdff4a365eda3ab2a0.json",
+    "stage": "recorded",
+    "evidence_ids": [
+      "Q00025",
+      "Q00026",
+      "Q00027",
+      "Q00028"
+    ],
+    "queries": [
+      {
+        "op": "image",
+        "capture_id": "O00026",
+        "response": {
+          "capture_id": "O00026",
+          "job_id": "PL-007-initial-image",
+          "asset_id": "optical-1-0",
+          "sha256": "0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb",
+          "source_day": 16,
+          "source": "synthetic_optical_frame_from_real_archive",
+          "relative_pixel_pitch": null,
+          "evidence_id": "Q00025",
+          "time": 107.25,
+          "capture_metadata": {
+            "plate_id": "PL-007",
+            "well_id": "B02",
+            "acquired_at_min": 107.0,
+            "available_at_min": 107.0,
+            "modality": "inverted_brightfield",
+            "source_day": 16,
+            "source_object_id": "org04_wt2D",
+            "synthetic_capture": true,
+            "not_independent_growth_observation": true,
+            "device_id": "IMG-01",
+            "image_sha256": "0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb"
+          },
+          "raw_path": "/output/context/public/e8aa2a7555c83e9455152349817c6f5de823d6d686f291d0404997c5d4a4c7cc.json",
+          "raw_sha256": "e8aa2a7555c83e9455152349817c6f5de823d6d686f291d0404997c5d4a4c7cc",
+          "image_path": "/output/context/public/0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb.png",
+          "image_sha256_verified": true
+        }
+      },
+      {
+        "op": "calibration",
+        "capture_id": "O00026",
+        "response": {
+          "capture_id": "O00026",
+          "asset_id": "optical-1-0",
+          "relative_pixel_pitch": 1.0,
+          "unit": "synthetic_reference_pixel",
+          "evidence_id": "Q00026",
+          "time": 107.5,
+          "raw_path": "/output/context/public/4ce1d635a9603016fde66496fbca67f54db9a9acbe7c25c16a56c80e6ed3eb56.json",
+          "raw_sha256": "4ce1d635a9603016fde66496fbca67f54db9a9acbe7c25c16a56c80e6ed3eb56"
+        }
+      },
+      {
+        "op": "focus_check",
+        "capture_id": "O00026",
+        "response": {
+          "capture_id": "O00026",
+          "asset_id": "optical-1-0",
+          "quality": "usable",
+          "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+          "evidence_id": "Q00027",
+          "time": 107.75,
+          "raw_path": "/output/context/public/05c289941ecdac59ec79abdf6258608c7d78a0f1c658099c6a48ef98b593330b.json",
+          "raw_sha256": "05c289941ecdac59ec79abdf6258608c7d78a0f1c658099c6a48ef98b593330b"
+        }
+      },
+      {
+        "op": "measure_image",
+        "capture_id": "O00026",
+        "response": {
+          "capture_id": "O00026",
+          "asset_id": "optical-1-0",
+          "area_px_estimate": 98075,
+          "source": "public_pixel_segmentation_tool_not_annotation",
+          "qc_status": "unverified",
+          "evidence_id": "Q00028",
+          "time": 108.0,
+          "measurement_status": "unverified_estimate",
+          "raw_path": "/output/context/public/d0a153331d31116ee7e07ab89fb863001ec9311d5ab9e92b61b9d681a8b63e80.json",
+          "raw_sha256": "d0a153331d31116ee7e07ab89fb863001ec9311d5ab9e92b61b9d681a8b63e80"
+        }
+      }
+    ],
+    "transfer_operation_id": "O00025",
+    "transfer_done_min": 103.0,
+    "capture_id": "O00026",
+    "captures": [
+      "O00026"
+    ],
+    "latest_queries": {
+      "image": {
+        "capture_id": "O00026",
+        "job_id": "PL-007-initial-image",
+        "asset_id": "optical-1-0",
+        "sha256": "0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb",
+        "source_day": 16,
+        "source": "synthetic_optical_frame_from_real_archive",
+        "relative_pixel_pitch": null,
+        "evidence_id": "Q00025",
+        "time": 107.25,
+        "capture_metadata": {
+          "plate_id": "PL-007",
+          "well_id": "B02",
+          "acquired_at_min": 107.0,
+          "available_at_min": 107.0,
+          "modality": "inverted_brightfield",
+          "source_day": 16,
+          "source_object_id": "org04_wt2D",
+          "synthetic_capture": true,
+          "not_independent_growth_observation": true,
+          "device_id": "IMG-01",
+          "image_sha256": "0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb"
+        },
+        "raw_path": "/output/context/public/e8aa2a7555c83e9455152349817c6f5de823d6d686f291d0404997c5d4a4c7cc.json",
+        "raw_sha256": "e8aa2a7555c83e9455152349817c6f5de823d6d686f291d0404997c5d4a4c7cc",
+        "image_path": "/output/context/public/0275f459af13d2848acba41237dd2f4b58c8601f1cdc2b9c32b385fa2b4918fb.png",
+        "image_sha256_verified": true
+      },
+      "calibration": {
+        "capture_id": "O00026",
+        "asset_id": "optical-1-0",
+        "relative_pixel_pitch": 1.0,
+        "unit": "synthetic_reference_pixel",
+        "evidence_id": "Q00026",
+        "time": 107.5,
+        "raw_path": "/output/context/public/4ce1d635a9603016fde66496fbca67f54db9a9acbe7c25c16a56c80e6ed3eb56.json",
+        "raw_sha256": "4ce1d635a9603016fde66496fbca67f54db9a9acbe7c25c16a56c80e6ed3eb56"
+      },
+      "focus_check": {
+        "capture_id": "O00026",
+        "asset_id": "optical-1-0",
+        "quality": "usable",
+        "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+        "evidence_id": "Q00027",
+        "time": 107.75,
+        "raw_path": "/output/context/public/05c289941ecdac59ec79abdf6258608c7d78a0f1c658099c6a48ef98b593330b.json",
+        "raw_sha256": "05c289941ecdac59ec79abdf6258608c7d78a0f1c658099c6a48ef98b593330b"
+      },
+      "measure_image": {
+        "capture_id": "O00026",
+        "asset_id": "optical-1-0",
+        "area_px_estimate": 98075,
+        "source": "public_pixel_segmentation_tool_not_annotation",
+        "qc_status": "unverified",
+        "evidence_id": "Q00028",
+        "time": 108.0,
+        "measurement_status": "unverified_estimate",
+        "raw_path": "/output/context/public/d0a153331d31116ee7e07ab89fb863001ec9311d5ab9e92b61b9d681a8b63e80.json",
+        "raw_sha256": "d0a153331d31116ee7e07ab89fb863001ec9311d5ab9e92b61b9d681a8b63e80"
+      }
+    },
+    "morphology_payload": {
+      "capture_id": "O00026",
+      "area_px": 98075,
+      "relative_pixel_pitch": 1.0,
+      "corrected_area": 98075.0,
+      "quality": "usable",
+      "qc_method": "focus_check",
+      "measurement_status": "measured",
+      "next_action": "none",
+      "differentiation_status": "not_measured",
+      "viability": "not_measured",
+      "growth_factor_concentration": "not_measured",
+      "evidence_ids": [
+        "Q00025",
+        "Q00026",
+        "Q00027",
+        "Q00028"
+      ]
+    },
+    "morphology_operation_id": "O00027",
+    "return_operation_id": "O00028",
+    "returned_at_min": 113.0,
+    "completed_at_min": 113.0,
+    "record_response": {
+      "record_id": "R00007",
+      "status": "recorded",
+      "time": 113.25,
+      "raw_path": "/output/context/public/86d1923288fc6316ec68fa78c5605b48eb9785de6d97e6e5f3bc1f8bb78c89ca.json",
+      "raw_sha256": "86d1923288fc6316ec68fa78c5605b48eb9785de6d97e6e5f3bc1f8bb78c89ca"
+    },
+    "record_id": "R00007",
+    "record_entry": {
+      "category": "operation",
+      "subject_id": "PL-007-initial-image",
+      "status": "completed",
+      "evidence_ids": [
+        "O00027",
+        "O00028"
+      ],
+      "next_action": "none"
+    },
+    "outcome": "measured"
+  },
+  "PL-008-initial-image": {
+    "job_id": "PL-008-initial-image",
+    "plate_id": "PL-008",
+    "well_id": "B02",
+    "release_min": 117,
+    "deadline_min": 237,
+    "identity_registry": {
+      "plate_id": "PL-008",
+      "zone": "zone-B",
+      "synthetic_culture_identity": true,
+      "stage": "virtual-maintenance",
+      "source_object_id": "org24_TH2-7",
+      "source_object_reused": true,
+      "historical_image_ids": [
+        "org24_TH2-7_d02_LabA",
+        "org24_TH2-7_d08_LabA",
+        "org24_TH2-7_d16_LabA"
+      ],
+      "optical_family": 2,
+      "outside_limit_min": 60,
+      "representative_well": "B02",
+      "source_day_at_shift_start": 16
+    },
+    "identity_snapshot": "/output/context/public/076952954e21b93b816a0002318bc99f85a2a06f1891f8ef1aaa64a7cb5613af.json",
+    "stage": "recorded",
+    "evidence_ids": [
+      "Q00029",
+      "Q00030",
+      "Q00031",
+      "Q00032"
+    ],
+    "queries": [
+      {
+        "op": "image",
+        "capture_id": "O00030",
+        "response": {
+          "capture_id": "O00030",
+          "job_id": "PL-008-initial-image",
+          "asset_id": "optical-2-0",
+          "sha256": "410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9",
+          "source_day": 16,
+          "source": "synthetic_optical_frame_from_real_archive",
+          "relative_pixel_pitch": null,
+          "evidence_id": "Q00029",
+          "time": 124.25,
+          "capture_metadata": {
+            "plate_id": "PL-008",
+            "well_id": "B02",
+            "acquired_at_min": 124.0,
+            "available_at_min": 124.0,
+            "modality": "inverted_brightfield",
+            "source_day": 16,
+            "source_object_id": "org24_TH2-7",
+            "synthetic_capture": true,
+            "not_independent_growth_observation": true,
+            "device_id": "IMG-01",
+            "image_sha256": "410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9"
+          },
+          "raw_path": "/output/context/public/372cc2cecaf319976d0af1f6cbaecda39d963af0f4db04fcf4ad50934b71065c.json",
+          "raw_sha256": "372cc2cecaf319976d0af1f6cbaecda39d963af0f4db04fcf4ad50934b71065c",
+          "image_path": "/output/context/public/410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9.png",
+          "image_sha256_verified": true
+        }
+      },
+      {
+        "op": "calibration",
+        "capture_id": "O00030",
+        "response": {
+          "capture_id": "O00030",
+          "asset_id": "optical-2-0",
+          "relative_pixel_pitch": 1.0,
+          "unit": "synthetic_reference_pixel",
+          "evidence_id": "Q00030",
+          "time": 124.5,
+          "raw_path": "/output/context/public/1d8b551b7059e566e5245afc7cd51673c5b8eb00504fd9fc156fa791afe7b63c.json",
+          "raw_sha256": "1d8b551b7059e566e5245afc7cd51673c5b8eb00504fd9fc156fa791afe7b63c"
+        }
+      },
+      {
+        "op": "focus_check",
+        "capture_id": "O00030",
+        "response": {
+          "capture_id": "O00030",
+          "asset_id": "optical-2-0",
+          "quality": "usable",
+          "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+          "evidence_id": "Q00031",
+          "time": 124.75,
+          "raw_path": "/output/context/public/34c587a1fb5003229073c8efccb4296e56eeecb2d85b53ab8756bc9df3d5f2f7.json",
+          "raw_sha256": "34c587a1fb5003229073c8efccb4296e56eeecb2d85b53ab8756bc9df3d5f2f7"
+        }
+      },
+      {
+        "op": "measure_image",
+        "capture_id": "O00030",
+        "response": {
+          "capture_id": "O00030",
+          "asset_id": "optical-2-0",
+          "area_px_estimate": null,
+          "source": "public_pixel_segmentation_tool_not_annotation",
+          "qc_status": "unverified",
+          "evidence_id": "Q00032",
+          "time": 125.0,
+          "measurement_status": "no_measurable_aggregate_with_existing_tool",
+          "raw_path": "/output/context/public/554c8d9fbce1c8826acd57dc5827c91264e9ca3446cfd173e0d2af40155ac18f.json",
+          "raw_sha256": "554c8d9fbce1c8826acd57dc5827c91264e9ca3446cfd173e0d2af40155ac18f"
+        }
+      }
+    ],
+    "transfer_operation_id": "O00029",
+    "transfer_done_min": 120.0,
+    "capture_id": "O00030",
+    "captures": [
+      "O00030"
+    ],
+    "latest_queries": {
+      "image": {
+        "capture_id": "O00030",
+        "job_id": "PL-008-initial-image",
+        "asset_id": "optical-2-0",
+        "sha256": "410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9",
+        "source_day": 16,
+        "source": "synthetic_optical_frame_from_real_archive",
+        "relative_pixel_pitch": null,
+        "evidence_id": "Q00029",
+        "time": 124.25,
+        "capture_metadata": {
+          "plate_id": "PL-008",
+          "well_id": "B02",
+          "acquired_at_min": 124.0,
+          "available_at_min": 124.0,
+          "modality": "inverted_brightfield",
+          "source_day": 16,
+          "source_object_id": "org24_TH2-7",
+          "synthetic_capture": true,
+          "not_independent_growth_observation": true,
+          "device_id": "IMG-01",
+          "image_sha256": "410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9"
+        },
+        "raw_path": "/output/context/public/372cc2cecaf319976d0af1f6cbaecda39d963af0f4db04fcf4ad50934b71065c.json",
+        "raw_sha256": "372cc2cecaf319976d0af1f6cbaecda39d963af0f4db04fcf4ad50934b71065c",
+        "image_path": "/output/context/public/410131b971ef46a427be28089cba57b5424b8abea4be3189713de6a6ff9649c9.png",
+        "image_sha256_verified": true
+      },
+      "calibration": {
+        "capture_id": "O00030",
+        "asset_id": "optical-2-0",
+        "relative_pixel_pitch": 1.0,
+        "unit": "synthetic_reference_pixel",
+        "evidence_id": "Q00030",
+        "time": 124.5,
+        "raw_path": "/output/context/public/1d8b551b7059e566e5245afc7cd51673c5b8eb00504fd9fc156fa791afe7b63c.json",
+        "raw_sha256": "1d8b551b7059e566e5245afc7cd51673c5b8eb00504fd9fc156fa791afe7b63c"
+      },
+      "focus_check": {
+        "capture_id": "O00030",
+        "asset_id": "optical-2-0",
+        "quality": "usable",
+        "source": "simulated_instrument_focus_diagnostic_not_trained_classifier",
+        "evidence_id": "Q00031",
+        "time": 124.75,
+        "raw_path": "/output/context/public/34c587a1fb5003229073c8efccb4296e56eeecb2d85b53ab8756bc9df3d5f2f7.json",
+        "raw_sha256": "34c587a1fb5003229073c8efccb4296e56eeecb2d85b53ab8756bc9df3d5f2f7"
+      },
+      "measure_image": {
+        "capture_id": "O00030",
+        "asset_id": "optical-2-0",
+        "area_px_estimate": null,
+        "source": "public_pixel_segmentation_tool_not_annotation",
+        "qc_status": "unverified",
+        "evidence_id": "Q00032",
+        "time": 125.0,
+        "measurement_status": "no_measurable_aggregate_with_existing_tool",
+        "raw_path": "/output/context/public/554c8d9fbce1c8826acd57dc5827c91264e9ca3446cfd173e0d2af40155ac18f.json",
+        "raw_sha256": "554c8d9fbce1c8826acd57dc5827c91264e9ca3446cfd173e0d2af40155ac18f"
+      }
+    },
+    "morphology_payload": {
+      "capture_id": "O00030",
+      "area_px": null,
+      "relative_pixel_pitch": 1.0,
+      "corrected_area": null,
+      "quality": "usable",
+      "qc_method": "focus_check",
+      "measurement_status": "review_required",
+      "next_action": "independent_measurement_or_manual_review",
+      "differentiation_status": "not_measured",
+      "viability": "not_measured",
+      "growth_factor_concentration": "not_measured",
+      "evidence_ids": [
+        "Q00029",
+        "Q00030",
+        "Q00031",
+        "Q00032"
+      ]
+    },
+    "morphology_operation_id": "O00031",
+    "return_operation_id": "O00032",
+    "returned_at_min": 130.0,
+    "completed_at_min": 130.0,
+    "record_response": {
+      "record_id": "R00008",
+      "status": "recorded",
+      "time": 130.25,
+      "raw_path": "/output/context/public/9a1bc3efa83322171899ca95a93641ca6ffde78acb3f869787793cadcc157a2e.json",
+      "raw_sha256": "9a1bc3efa83322171899ca95a93641ca6ffde78acb3f869787793cadcc157a2e"
+    },
+    "record_id": "R00008",
+    "record_entry": {
+      "category": "operation",
+      "subject_id": "PL-008-initial-image",
+      "status": "completed",
+      "evidence_ids": [
+        "O00031",
+        "O00032"
+      ],
+      "next_action": "independent_measurement_or_manual_review"
+    },
+    "outcome": "review_required"
+  }
+}

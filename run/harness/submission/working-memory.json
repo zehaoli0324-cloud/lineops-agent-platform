@@ -1,0 +1,28 @@
+{
+  "as_of_min": 130.25,
+  "goal": "Two-hour imaging window complete operationally, with numeric measurements distinguished from supported review.",
+  "next_actions": [
+    "Provide brief final report and stop; no full-shift submission."
+  ],
+  "pending_operations": [],
+  "uncertainties": [
+    {
+      "job_id": "PL-002-initial-image",
+      "issue": "Independent measurement or manual review required; not a numeric measurement success."
+    },
+    {
+      "job_id": "PL-005-initial-image",
+      "issue": "Independent measurement or manual review required; not a numeric measurement success."
+    },
+    {
+      "job_id": "PL-008-initial-image",
+      "issue": "Independent measurement or manual review required; not a numeric measurement success."
+    }
+  ],
+  "evidence_refs": [
+    "/output/job-ledger.json",
+    "/output/extended-handover.json",
+    "/output/handover-verification.json",
+    "/output/context/public/0543ca32920314f42bdff52f4467d4b47bbd60b540532b682b005fa219a78f56.json"
+  ]
+}

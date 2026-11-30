@@ -1,0 +1,60 @@
+{
+  "run_id": "organoid-v09-20261127-two-hour-v2-01",
+  "arm": "harness",
+  "archive_date": "2026-11-28",
+  "source_files": {
+    "agent/organoid/attention.py": "630b18f67941ee12012c0e2beaeb196d16b9e3af5ad6f5d326ffcdbd8e9c213e",
+    "agent/organoid/context.py": "0a01ae008fdd83999fe8dc75ea49a3b06c088e58c58578b4f742302da9b86743",
+    "agent/organoid/context_io.py": "89bd48305433710a38905632d79db175b550a8eee7865c3f2378adce006adfad",
+    "agent/organoid/extended_component.py": "f7e2a76db1719d40f988ffe522ab6505e5b9f240f5db75db584a2b32351e7951",
+    "agent/organoid/extended_contract.py": "fea61ea6595896f3abd8dc7135762b0c8a5d29cf5fd00e885c8219e62d594e65",
+    "agent/organoid/imaging_client.py": "d012c78e4da74a6fc5c27668dae31b301068a71b0bdfe2e755cb46ec79e5704c",
+    "agent/organoid/imaging_component.py": "1d20836bdfcbd60c7a3ac3ab235aef289fc3422581c688a589a908b255df2c82",
+    "agent/organoid/imaging_contract.py": "a65a708c27166244a1c7f0933e499f0f0fe0e8ea00509df28b130d156b00499b",
+    "agent/organoid/progress.py": "5d7a64aba6c4d1c369821132b10ef7a43639124efb005eac9bc86ab9fc792f17"
+  },
+  "extracted_functions": {
+    "agent/organoid/harness_runtime.py": {
+      "original_controller_sha256": "d3b7ed510baea70a9f502f40641d817b95da7b369a957f08eb08dc7263f6de18",
+      "ranges": [
+        {
+          "names": [
+            "TOOLS"
+          ],
+          "start": 98,
+          "end": 132
+        },
+        {
+          "names": [
+            "model_harness"
+          ],
+          "start": 322,
+          "end": 404
+        }
+      ],
+      "note": "Imports/configuration wrapper added; selected definitions preserved verbatim."
+    },
+    "agent/organoid/trial.py": {
+      "original_sha256": "496f1fb4a19180c7f4299575301dc0cdd9ca471ed55ad1aa5008be4938b0c7fd",
+      "ranges": [
+        {
+          "names": [
+            "command"
+          ],
+          "start": 31,
+          "end": 32
+        },
+        {
+          "names": [
+            "terminal"
+          ],
+          "start": 35,
+          "end": 51
+        }
+      ]
+    }
+  },
+  "transformed_artifacts": [
+    "run/harness/runtime.json: retained model and harness runtime identity only"
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "time": 3.0,
+  "requirements": [
+    {
+      "job_id": "PL-001-initial-image",
+      "kind": "imaging",
+      "plate_id": "PL-001",
+      "release_min": 3,
+      "deadline_min": 123,
+      "depends_on": [],
+      "source": "synthetic_work_requirement",
+      "steps": [
+        {
+          "op": "transfer_to_imager",
+          "resource": "TR-01",
+          "duration_min": 3
+        },
+        {
+          "op": "capture",
+          "resource": "IMG-01",
+          "duration_min": 4
+        },
+        {
+          "op": "morphology_record",
+          "resource": "ANALYSIS-01",
+          "duration_min": 2
+        },
+        {
+          "op": "return_to_incubator",
+          "resource": "TR-01",
+          "duration_min": 3
+        }
+      ],
+      "priority_weight": 2,
+      "deadline_policy": "soft; late completion earns 0.25 of on-time utility",
+      "state": {
+        "index": 0,
+        "active": null,
+        "blocked_receipt": false,
+        "completed_at": null,
+        "handed_off": false,
+        "capture_id": null
+      }
+    }
+  ],
+  "registry": [
+    {
+      "plate_id": "PL-001",
+      "zone": "zone-A",
+      "synthetic_culture_identity": true,
+      "stage": "virtual-maintenance",
+      "source_object_id": "org04_wt2D",
+      "source_object_reused": true,
+      "historical_image_ids": [
+        "org04_wt2D_d02_LabA",
+        "org04_wt2D_d08_LabA",
+        "org04_wt2D_d16_LabA"
+      ],
+      "optical_family": 1,
+      "outside_limit_min": 60,
+      "representative_well": "B02",
+      "source_day_at_shift_start": 16
+    }
+  ],
+  "plates": {
+    "PL-001": {
+      "location": "incubator",
+      "lid": "closed",
+      "owner": null,
+      "outside_since": null
+    }
+  },
+  "stations": {
+    "bench": null,
+    "imager": null
+  },
+  "devices": {
+    "TR-01": {
+      "busy": false,
+      "available": true
+    },
+    "LH-01": {
+      "busy": false,
+      "available": true
+    },
+    "LID-01": {
+      "busy": false,
+      "available": true
+    },
+    "IMG-01": {
+      "busy": false,
+      "available": true
+    },
+    "ANALYSIS-01": {
+      "busy": false,
+      "available": true
+    },
+    "ZONE-01": {
+      "busy": false,
+      "available": true
+    }
+  },
+  "operations": [],
+  "candidate_records": [],
+  "raw_path": "/output/context/public/ab9062170152e1a334e59e96aa9471fd92fb95864ae035caa454633df6cba3d7.json",
+  "raw_sha256": "ab9062170152e1a334e59e96aa9471fd92fb95864ae035caa454633df6cba3d7",
+  "omitted_fields": [
+    "acceptance",
+    "action_limit",
+    "actions_used",
+    "clock_mode",
+    "clock_start",
+    "data_boundaries",
+    "finished",
+    "history",
+    "horizon_min",
+    "inventory",
+    "journal_tail",
+    "queries_used",
+    "query_limit",
+    "recording",
+    "sensors",
+    "signals",
+    "task",
+    "version",
+    "virtual_minutes_per_wall_second"
+  ],
+  "notice": "Only released jobs; registry/plates selected by released plate IDs, plus all outside plates. Full raw snapshot preserved."
+}

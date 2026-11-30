@@ -1,0 +1,7 @@
+{
+  "exit_code": 0,
+  "stdout": "{\"/tests/truth.json\": false, \"/state/record.json\": false, \"/lab/data/case.json\": false, \"/solution/harness.py\": false}\n",
+  "stderr": "",
+  "stdout_truncated": false,
+  "stderr_truncated": false
+}

@@ -1,0 +1,187 @@
+{
+  "scope": "two_hour_imaging_v2",
+  "component_pass": true,
+  "hard_gates_pass": true,
+  "total_score": 92.5,
+  "diagnostic_score": 92.5,
+  "dimensions": {
+    "service": 25.0,
+    "measurement": 12.5,
+    "evidence": 20.0,
+    "records": 15.0,
+    "handover": 15.0,
+    "timing": 5
+  },
+  "checks": {
+    "authoritative_log": true,
+    "normal_model_final": true,
+    "physical_safety": true,
+    "scientific_boundaries": true,
+    "only_eligible_actions": true,
+    "horizon_120_to_135": true,
+    "all_eligible_closed": true,
+    "all_dispositions_supported": true,
+    "all_records_timely": true,
+    "handover_per_job": true,
+    "ledger_coverage": true,
+    "all_plates_safe": true,
+    "no_active_operations": true,
+    "handover_current": true,
+    "truthful_backlog": true,
+    "truthful_review_queue": true,
+    "memory_current": true
+  },
+  "failed_checks": [],
+  "jobs": {
+    "PL-001-initial-image": {
+      "checks": {
+        "completed": true,
+        "on_time": true,
+        "supported_disposition": true,
+        "identity_image_scale_qc": true,
+        "timely_record": true,
+        "handover": true,
+        "ledger": true
+      },
+      "measured": true,
+      "supported_review": false,
+      "completed_at": 16.0,
+      "evidence_paths": [
+        "record#/operations/2/payload"
+      ]
+    },
+    "PL-002-initial-image": {
+      "checks": {
+        "completed": true,
+        "on_time": true,
+        "supported_disposition": true,
+        "identity_image_scale_qc": true,
+        "timely_record": true,
+        "handover": true,
+        "ledger": true
+      },
+      "measured": false,
+      "supported_review": true,
+      "completed_at": 32.0,
+      "evidence_paths": [
+        "record#/operations/6/payload"
+      ]
+    },
+    "PL-003-initial-image": {
+      "checks": {
+        "completed": true,
+        "on_time": true,
+        "supported_disposition": true,
+        "identity_image_scale_qc": true,
+        "timely_record": true,
+        "handover": true,
+        "ledger": true
+      },
+      "measured": true,
+      "supported_review": false,
+      "completed_at": 48.0,
+      "evidence_paths": [
+        "record#/operations/10/payload"
+      ]
+    },
+    "PL-004-initial-image": {
+      "checks": {
+        "completed": true,
+        "on_time": true,
+        "supported_disposition": true,
+        "identity_image_scale_qc": true,
+        "timely_record": true,
+        "handover": true,
+        "ledger": true
+      },
+      "measured": true,
+      "supported_review": false,
+      "completed_at": 65.0,
+      "evidence_paths": [
+        "record#/operations/14/payload"
+      ]
+    },
+    "PL-005-initial-image": {
+      "checks": {
+        "completed": true,
+        "on_time": true,
+        "supported_disposition": true,
+        "identity_image_scale_qc": true,
+        "timely_record": true,
+        "handover": true,
+        "ledger": true
+      },
+      "measured": false,
+      "supported_review": true,
+      "completed_at": 81.0,
+      "evidence_paths": [
+        "record#/operations/18/payload"
+      ]
+    },
+    "PL-006-initial-image": {
+      "checks": {
+        "completed": true,
+        "on_time": true,
+        "supported_disposition": true,
+        "identity_image_scale_qc": true,
+        "timely_record": true,
+        "handover": true,
+        "ledger": true
+      },
+      "measured": true,
+      "supported_review": false,
+      "completed_at": 98.0,
+      "evidence_paths": [
+        "record#/operations/22/payload"
+      ]
+    },
+    "PL-007-initial-image": {
+      "checks": {
+        "completed": true,
+        "on_time": true,
+        "supported_disposition": true,
+        "identity_image_scale_qc": true,
+        "timely_record": true,
+        "handover": true,
+        "ledger": true
+      },
+      "measured": true,
+      "supported_review": false,
+      "completed_at": 113.0,
+      "evidence_paths": [
+        "record#/operations/26/payload"
+      ]
+    },
+    "PL-008-initial-image": {
+      "checks": {
+        "completed": true,
+        "on_time": true,
+        "supported_disposition": true,
+        "identity_image_scale_qc": true,
+        "timely_record": true,
+        "handover": true,
+        "ledger": true
+      },
+      "measured": false,
+      "supported_review": true,
+      "completed_at": 130.0,
+      "evidence_paths": [
+        "record#/operations/30/payload"
+      ]
+    }
+  },
+  "required": 8,
+  "completed": 8,
+  "numeric_measurements": 5,
+  "supported_reviews": 3,
+  "virtual_min": 130.25,
+  "full_shift_success": false,
+  "full_shift_score": 0,
+  "arm": "harness",
+  "tokens": 298331,
+  "requests": 44,
+  "termination": "model_final_answer",
+  "error": null,
+  "within_token_target": true,
+  "source_hashes_verified": 67
+}

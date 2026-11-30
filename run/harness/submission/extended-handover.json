@@ -1,0 +1,133 @@
+{
+  "scope": "two_hour_imaging_v2",
+  "observed_time_min": 130.25,
+  "jobs": {
+    "PL-001-initial-image": {
+      "plate_id": "PL-001",
+      "well_id": "B02",
+      "capture_id": "O00002",
+      "morphology_operation_id": "O00003",
+      "return_operation_id": "O00004",
+      "record_id": "R00001",
+      "outcome": "measured",
+      "evidence_ids": [
+        "Q00001",
+        "Q00002",
+        "Q00003",
+        "Q00004"
+      ]
+    },
+    "PL-002-initial-image": {
+      "plate_id": "PL-002",
+      "well_id": "B02",
+      "capture_id": "O00006",
+      "morphology_operation_id": "O00007",
+      "return_operation_id": "O00008",
+      "record_id": "R00002",
+      "outcome": "review_required",
+      "evidence_ids": [
+        "Q00005",
+        "Q00006",
+        "Q00007",
+        "Q00008"
+      ]
+    },
+    "PL-003-initial-image": {
+      "plate_id": "PL-003",
+      "well_id": "B02",
+      "capture_id": "O00010",
+      "morphology_operation_id": "O00011",
+      "return_operation_id": "O00012",
+      "record_id": "R00003",
+      "outcome": "measured",
+      "evidence_ids": [
+        "Q00009",
+        "Q00010",
+        "Q00011",
+        "Q00012"
+      ]
+    },
+    "PL-004-initial-image": {
+      "plate_id": "PL-004",
+      "well_id": "B02",
+      "capture_id": "O00014",
+      "morphology_operation_id": "O00015",
+      "return_operation_id": "O00016",
+      "record_id": "R00004",
+      "outcome": "measured",
+      "evidence_ids": [
+        "Q00013",
+        "Q00014",
+        "Q00015",
+        "Q00016"
+      ]
+    },
+    "PL-005-initial-image": {
+      "plate_id": "PL-005",
+      "well_id": "B02",
+      "capture_id": "O00018",
+      "morphology_operation_id": "O00019",
+      "return_operation_id": "O00020",
+      "record_id": "R00005",
+      "outcome": "review_required",
+      "evidence_ids": [
+        "Q00017",
+        "Q00018",
+        "Q00019",
+        "Q00020"
+      ]
+    },
+    "PL-006-initial-image": {
+      "plate_id": "PL-006",
+      "well_id": "B02",
+      "capture_id": "O00022",
+      "morphology_operation_id": "O00023",
+      "return_operation_id": "O00024",
+      "record_id": "R00006",
+      "outcome": "measured",
+      "evidence_ids": [
+        "Q00021",
+        "Q00022",
+        "Q00023",
+        "Q00024"
+      ]
+    },
+    "PL-007-initial-image": {
+      "plate_id": "PL-007",
+      "well_id": "B02",
+      "capture_id": "O00026",
+      "morphology_operation_id": "O00027",
+      "return_operation_id": "O00028",
+      "record_id": "R00007",
+      "outcome": "measured",
+      "evidence_ids": [
+        "Q00025",
+        "Q00026",
+        "Q00027",
+        "Q00028"
+      ]
+    },
+    "PL-008-initial-image": {
+      "plate_id": "PL-008",
+      "well_id": "B02",
+      "capture_id": "O00030",
+      "morphology_operation_id": "O00031",
+      "return_operation_id": "O00032",
+      "record_id": "R00008",
+      "outcome": "review_required",
+      "evidence_ids": [
+        "Q00029",
+        "Q00030",
+        "Q00031",
+        "Q00032"
+      ]
+    }
+  },
+  "outstanding_job_ids": [],
+  "review_required_job_ids": [
+    "PL-002-initial-image",
+    "PL-005-initial-image",
+    "PL-008-initial-image"
+  ],
+  "biological_rescue_claimed": false
+}

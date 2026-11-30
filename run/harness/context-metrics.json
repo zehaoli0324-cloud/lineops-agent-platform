@@ -1,0 +1,838 @@
+[
+  {
+    "request": 1,
+    "input_chars": 10539,
+    "retained_turns": 0,
+    "archived_turns": 0,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 2,
+    "input_chars": 14834,
+    "retained_turns": 1,
+    "archived_turns": 0,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 3,
+    "input_chars": 17063,
+    "retained_turns": 2,
+    "archived_turns": 0,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 4,
+    "input_chars": 19568,
+    "retained_turns": 2,
+    "archived_turns": 1,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 5,
+    "input_chars": 27947,
+    "retained_turns": 2,
+    "archived_turns": 2,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 6,
+    "input_chars": 30440,
+    "retained_turns": 2,
+    "archived_turns": 3,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 7,
+    "input_chars": 31680,
+    "retained_turns": 2,
+    "archived_turns": 4,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 8,
+    "input_chars": 33709,
+    "retained_turns": 2,
+    "archived_turns": 5,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 9,
+    "input_chars": 28738,
+    "retained_turns": 2,
+    "archived_turns": 6,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 10,
+    "input_chars": 28850,
+    "retained_turns": 2,
+    "archived_turns": 7,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 11,
+    "input_chars": 32891,
+    "retained_turns": 2,
+    "archived_turns": 8,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 12,
+    "input_chars": 30908,
+    "retained_turns": 2,
+    "archived_turns": 9,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 13,
+    "input_chars": 30209,
+    "retained_turns": 2,
+    "archived_turns": 10,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 14,
+    "input_chars": 33085,
+    "retained_turns": 2,
+    "archived_turns": 11,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 15,
+    "input_chars": 31781,
+    "retained_turns": 2,
+    "archived_turns": 12,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 16,
+    "input_chars": 32193,
+    "retained_turns": 2,
+    "archived_turns": 13,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 17,
+    "input_chars": 34084,
+    "retained_turns": 2,
+    "archived_turns": 14,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 18,
+    "input_chars": 32545,
+    "retained_turns": 2,
+    "archived_turns": 15,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 19,
+    "input_chars": 28217,
+    "retained_turns": 2,
+    "archived_turns": 16,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 20,
+    "input_chars": 28490,
+    "retained_turns": 2,
+    "archived_turns": 17,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 21,
+    "input_chars": 32991,
+    "retained_turns": 2,
+    "archived_turns": 18,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 22,
+    "input_chars": 30280,
+    "retained_turns": 2,
+    "archived_turns": 19,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 23,
+    "input_chars": 31073,
+    "retained_turns": 2,
+    "archived_turns": 20,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 24,
+    "input_chars": 32761,
+    "retained_turns": 2,
+    "archived_turns": 21,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 25,
+    "input_chars": 28324,
+    "retained_turns": 2,
+    "archived_turns": 22,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 26,
+    "input_chars": 29043,
+    "retained_turns": 2,
+    "archived_turns": 23,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 27,
+    "input_chars": 26868,
+    "retained_turns": 2,
+    "archived_turns": 24,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 28,
+    "input_chars": 25794,
+    "retained_turns": 2,
+    "archived_turns": 25,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 29,
+    "input_chars": 32365,
+    "retained_turns": 2,
+    "archived_turns": 26,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 30,
+    "input_chars": 24779,
+    "retained_turns": 1,
+    "archived_turns": 28,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 31,
+    "input_chars": 23943,
+    "retained_turns": 1,
+    "archived_turns": 29,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 32,
+    "input_chars": 35864,
+    "retained_turns": 2,
+    "archived_turns": 29,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 33,
+    "input_chars": 30657,
+    "retained_turns": 2,
+    "archived_turns": 30,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 34,
+    "input_chars": 30257,
+    "retained_turns": 2,
+    "archived_turns": 31,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 35,
+    "input_chars": 30647,
+    "retained_turns": 2,
+    "archived_turns": 32,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 36,
+    "input_chars": 30439,
+    "retained_turns": 2,
+    "archived_turns": 33,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 37,
+    "input_chars": 31714,
+    "retained_turns": 2,
+    "archived_turns": 34,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 38,
+    "input_chars": 34342,
+    "retained_turns": 2,
+    "archived_turns": 35,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 39,
+    "input_chars": 23621,
+    "retained_turns": 1,
+    "archived_turns": 37,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 40,
+    "input_chars": 34784,
+    "retained_turns": 2,
+    "archived_turns": 37,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 41,
+    "input_chars": 35185,
+    "retained_turns": 2,
+    "archived_turns": 38,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 42,
+    "input_chars": 34055,
+    "retained_turns": 2,
+    "archived_turns": 39,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 43,
+    "input_chars": 31619,
+    "retained_turns": 1,
+    "archived_turns": 41,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  },
+  {
+    "request": 44,
+    "input_chars": 30404,
+    "retained_turns": 1,
+    "archived_turns": 42,
+    "policy": {
+      "version": "evidence-context-v4.1",
+      "max_input_chars": 36000,
+      "recent_turns": 2,
+      "stdout_chars": 4800,
+      "stderr_chars": 1800,
+      "catalog_entries": 6,
+      "working_memory_chars": 2400,
+      "deduplicate": false,
+      "json_delta": false,
+      "repeated_call_stop": 6,
+      "pinned_protocol_chars": 18000
+    }
+  }
+]
