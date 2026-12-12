@@ -4,6 +4,8 @@
 
 [中文](README.md) · [Task](task/instruction.md) · [Deployment guide, Chinese](DEPLOYMENT.md) · [Data provenance](DATA.md)
 
+> **[Biocomputing product design (Chinese)](docs/biocomputing/README.md)** covers neural stem cell differentiation and brain organoid culture, system integration and acceptance, and ongoing operations. The [offline demo](docs/biocomputing/demo.html) replays synthetic records. The benchmark below covers simulated imaging only.
+
 This repository ships a task, a simulated laboratory, a single-decision-agent harness, independent graders, and a frozen historical run. It needs no Codex installation or local model weights. New runs use a user-configured Responses API.
 
 ## Scope

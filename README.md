@@ -4,6 +4,10 @@
 
 [English](README.en.md) · [题面](task/instruction.md) · [部署详解](DEPLOYMENT.md) · [数据来源](DATA.md) · [历史运行说明](ARCHIVE_README.md)
 
+> **[生物计算机三阶段产品设计](docs/biocomputing/README.md)** · [神经干细胞分化与类脑器官培养](docs/biocomputing/01-cultivation.md) → [上机与整机验收](docs/biocomputing/02-integration.md) → [运行与维护](docs/biocomputing/03-operations.md)
+>
+> [下载后离线体验三阶段演示](docs/biocomputing/demo.html)。演示为模拟记录回放，产品设计与下方可复现的成像评测分开。
+
 这是一套可运行的研究题包，包含模拟实验室、公开工具、单决策 Agent harness、独立评分器和一次完整的历史运行记录。它考察模型能否在预算和设备约束下持续完成工作，并留下可核对的证据。
 
 > **当前版本：12h 底层模拟环境，2h 成像组件挑战。** 默认启动器要求处理前 120 分钟释放的 8 项成像任务，在第 135 分钟前完成安全收尾。完整 12h 环境含 44 项任务，但本仓库的模型成绩只覆盖早期成像组件，不代表完成了整班培养维护。
@@ -162,6 +166,7 @@ python3 run.py --grade-run runs/harness-01
 ## 仓库结构
 
 ```text
+docs/biocomputing/     三阶段产品设计和只读交互演示（模拟数据）
 task/                  题面、模拟服务、数据、独立评分器、作者参考解
 agent/organoid/        冻结的 harness、上下文、注意力路由与组件评分
 deploy/                可移植 API 网关、容器构建文件、网关测试

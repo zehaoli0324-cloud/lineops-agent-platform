@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>LineOps · 一枚类脑器官的设备履历</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#15343a;--teal:#016b5e;--fog:#f2f6f5;--line:#d7e4e2;--text:#475f64;--alert:#984610}
+body{margin:0;background:var(--fog);color:var(--ink);font:15px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+header{background:#10343a;color:#fff}
+main,.bar{width:min(1060px,93%);margin:auto}
+.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.bar{min-height:66px;padding:12px 0}
+.brand{font-size:21px;font-weight:700;letter-spacing:-.6px}
+.bar span:last-child{font-size:13px;color:#bce5dc}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(22px,3vw,30px);line-height:1.4;margin:26px 0 5px}
+h2{font-size:21px;line-height:1.45;margin:6px 0 10px}
+h3{font-size:15px;margin:0 0 8px}
+p,small{color:var(--text)}
+small,.meta{font-size:13px}
+.meta{font-weight:600;color:var(--teal);letter-spacing:.03em}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);padding:9px 14px;min-height:44px}
+button:hover{border-color:var(--teal)}
+button:focus-visible{outline:3px solid #e5952a;outline-offset:3px}
+button[aria-pressed=true],.primary{background:var(--teal);border-color:var(--teal);color:#fff}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0 16px}
+nav button{font-weight:600;text-align:left}
+nav b{font:600 13px ui-monospace,monospace;margin-right:10px}
+article{padding:clamp(16px,3vw,30px);border-radius:15px;background:white;border:1px solid var(--line)}
+.split{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(16px,3vw,30px);margin-top:18px}
+aside{border-left:1px solid var(--line);padding-left:24px}
+.figures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#365459;border-radius:10px;overflow:hidden;margin-bottom:12px}
+figure{margin:0;background:#112f35;color:#e0f5ee;text-align:center;padding:13px 7px}
+figcaption{font-size:13px}
+figure b{font-size:18px}
+.field{margin:14px auto;width:92%;max-width:138px;aspect-ratio:1;border-radius:50%;position:relative;overflow:hidden;border:2px solid #86aba7;box-shadow:0 0 0 4px #27464c;background:#193d42}
+.field i{position:absolute;width:13%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(#b2dfcc,#4c9b89);border:1px solid #90dfcd}
+.cut:after{content:"";position:absolute;inset:0 0 0 69%;border-left:1px dashed #f5bb7a;background:repeating-linear-gradient(45deg,#604a36,#604a36 4px,#876342 4px,#876342 5px)}
+.unknown{display:grid;place-items:center;color:#c0d6d4;font-size:25px;border-style:dashed}
+.callout{padding:14px;background:#ecf7f3;border-radius:9px;margin:14px 0}
+.callout strong{color:var(--teal)}
+.callout p{font-size:14px;margin-top:4px}
+.warn{background:#fff4e8}
+.warn strong,.warnText{color:var(--alert)}
+.choice{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.choice button{font-size:14px}
+.record{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.record:first-child{padding-top:0}
+.record b{display:block;flex-shrink:0;font-weight:600;color:var(--teal)}
+.record .warnText{color:var(--alert)}
+.record strong{font-size:15px;font-weight:600;display:block}
+.record small{display:block}
+.bottom{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}
+.bottom small{max-width:65%}
+.chans{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin:10px 0 14px}
+.chans b{display:grid;place-items:center;aspect-ratio:1;font:500 12px ui-monospace,monospace;background:#dbefe9;border-radius:4px;color:var(--teal)}
+.chans .missing{background:repeating-linear-gradient(-45deg,#fae5ce,#fae5ce 4px,#ffefd9 4px,#ffefd9 7px);color:#763810;border-bottom:2px solid #d57520}
+details{padding:16px 0;color:var(--text);font-size:14px}
+summary{cursor:pointer;color:var(--teal);font-weight:600}
+details p{margin:8px 0}
+footer{font-size:13px;margin-bottom:24px;color:var(--text)}
+[hidden]{display:none!important}
+@media(max-width:755px){
+.split{grid-template-columns:1fr}
+aside{border-left:none;border-top:1px solid var(--line);padding:16px 0 0}
+nav{gap:5px}nav b{display:block;margin:0 0 4px}nav button{font-size:14px;padding:8px;text-align:center}
+.bottom small{max-width:100%}.bottom button{width:100%}
+.bar{gap:6px}.bar span:last-child{font-size:12px}
+}
+@media(max-width:430px){.chans{grid-template-columns:repeat(8,minmax(0,1fr))}.chans b{font-size:12px}figure{padding:10px 4px}.record{gap:7px}.record b{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="bar"><span class="brand">LineOps</span><span>模拟履历回放　/　只读 · 无设备连接</span></div></header>
+<main>
+<h1>一枚类脑器官的设备履历</h1>
+<p>从来源孔到计算任务，查看每次交接依据。三个阶段均可独立回放。</p>
+<nav aria-label="选择阶段">
+<button data-stage="0" aria-pressed="true"><b>01</b>分化与培养</button>
+<button data-stage="1" aria-pressed="false"><b>02</b>上机与验收</button>
+<button data-stage="2" aria-pressed="false"><b>03</b>运行与维护</button>
+</nav>
+<article id="stage" aria-live="polite"></article>
+<noscript>请在支持 JavaScript 的浏览器中本地打开，或在仓库中阅读三个阶段的文档。</noscript>
+<details>
+<summary>从运行任务回查来源</summary>
+<p>RUN-211 → BIO-03 / MEA-09 → BIND-03 / P2 → ORG-042 → TX-042 → PL-017 / D6 → NSC-07。</p>
+<p>转出前只追溯到来源孔。接收时才为样本建立独立编号。48 路是设备统计，无法将所有通道的变化归因于 P2 样本。</p>
+</details>
+<footer>模拟数据和轮廓示意仅用于产品讨论。各阶段重放已有示例记录，点击不会写入真实工单、批准任务或操作设备。</footer>
+</main>
+<script>
+'use strict';
+const panel=document.getElementById('stage');
+const tabs=[...document.querySelectorAll('[data-stage]')];
+const state={stage:0,photo:-1,task:0,recovered:false};
+const callout=(heading,body,warn=false)=>'<div class="callout '+(warn?'warn':'')+'"><strong>'+heading+'</strong><p>'+body+'</p></div>';
+const entry=(name,source,result,warn=false)=>'<div class="record"><div><strong>'+name+'</strong><small>'+source+'</small></div><b class="'+(warn?'warnText':'')+'">'+result+'</b></div>';
+const choice=(key,values,active)=>'<div class="choice">'+values.map((v,i)=>'<button data-'+key+'="'+i+'" aria-pressed="'+(i===active)+'">'+v+'</button>').join('')+'</div>';
+function frame(meta,heading,intro,left,right,foot,next){
+  return '<div class="meta">'+meta+'</div><h2>'+heading+'</h2><p>'+intro+'</p><div class="split"><div>'+left+'</div><aside>'+right+'</aside></div><div class="row bottom"><small>'+foot+'</small><button class="primary" data-next="1">'+next+' →</button></div>';
+}
+const original={plate:'PL-017',well:'D6',job:'J-08',at:'09:42:16'};
+const photos=[
+  {plate:'PL-071',well:'D6',job:'J-17',at:'09:53:30',count:7,complete:true},
+  {plate:'PL-017',well:'D6',job:'J-08',at:'09:55:12',count:8,complete:true}
+];
+function matches(photo){
+  return !!photo && ['plate','well','job'].every(k=>photo[k]===original[k]) && photo.at>original.at && photo.complete;
+}
+function field(label,n,cut=false){
+  const dots=[[34,22],[55,28],[30,46],[50,53],[28,67],[53,78],[79,34],[78,60]];
+  let marks=n===null?'?':dots.slice(0,n).map(([x,y])=>'<i style="left:'+x+'%;top:'+y+'%"></i>').join('');
+  return '<figure><figcaption>'+label+'</figcaption><div aria-hidden="true" class="field '+(cut?'cut':n===null?'unknown':'')+'">'+marks+'</div><b>'+(n===null?'待核对':n+' 个')+'</b></figure>';
+}
+function cultivation(){
+  const photo=photos[state.photo],ok=matches(photo);
+  const left='<div class="figures">'+field('换液前',8)+field('换液后',6,true)+field('复拍',ok?photo.count:null)+'</div><small>轮廓示意 · 斜纹区域没有被拍到。操作日志显示重试一次后完成。</small>'+
+  entry('成像记录','09:42:16 · PL-017 / D6 · J-08','右缘缺图',true);
+  let decision=callout('先核对复拍记录','两个候选文件都标为 D6。按板号、任务、孔位和时间核对后，再比较数量。');
+  if(photo&&!ok)decision=callout('排除该文件','板号和任务不匹配，七个轮廓不写入本孔。请核对另一份复拍。',true);
+  if(ok)decision=callout('人工复核记录 · 视野遗漏','全孔复拍恢复为 8 个可见轮廓。图像复核结束，样本交接还需要单独的质控和签字。');
+  const right='<h3>查看一份复拍</h3>'+choice('photo',photos.map(p=>p.plate+' · '+p.at),state.photo)+decision;
+  return frame('NSC-07　/　PL-017 · D6','同一孔，为什么少看见两个轮廓？','神经干细胞批次已关联分化、阶段审核和持续培养记录。96 孔均有执行完成回执，此处回放 D6 的异常。',left,right,'下一阶段独立回放交接单 TX-042，转出前身份仅精确到孔。','查看上机验收');
+}
+const tasks=[
+  {id:'REC-v1',label:'记录任务',proof:'TEST-REC-03 符合已约定的记录完整性要求。',allowed:true},
+  {id:'LOOP-v1',label:'闭环任务',proof:'缺少区分实时反馈与历史回放的对照。端到端读写通过仍不足以证明任务达标。',allowed:false}
+];
+function integration(){
+  const task=tasks[state.task];
+  const left=entry('硬件和维持系统','HW-03 · 主机 BIO-03 与阵列 MEA-09 已核对','通过')+
+    entry('接收与位置','TX-042 · 接收后编号 ORG-042，位置 P2','通过')+
+    entry('装载基线','BASE-03 · 与装载前硬件记录分开保存','已登记')+
+    entry('端到端读写','IO-03 · 输出证据和返回记录可核对','通过');
+  const right='<h3>按任务查看许可</h3>'+choice('task',tasks.map(t=>t.label),state.task)+
+    callout(task.id+(task.allowed?' · 允许记录':' · 暂不开放'),task.proof,!task.allowed)+
+    '<small>示例交付单仅批准记录任务。更换样本或阵列后需建立新的绑定并复验。</small>';
+  return frame('ORG-042　/　BIND-03　/　P2','同一台主机，能接哪一种任务？','培养负责人另行完成质控审核。接收组将样本、微电极阵列、采集设备和软件版本登记在同一份装载记录中。',left,right,'运行阶段回放已授权的 REC-v1 记录任务。','查看运行事件');
+}
+// Minutes from 10:00, half-open intervals. This example assumes one unchanged channel map.
+const gap=[12,24],lost=Array.from({length:19},(_,i)=>i+30);
+const jobs=[
+  {id:'RUN-211',start:0,end:30,last:48},
+  {id:'AN-212',start:12,end:24,last:12},
+  {id:'AN-213',start:24,end:30,last:48}
+];
+function impact(job){
+  const minutes=Math.max(0,Math.min(job.end,gap[1])-Math.max(job.start,gap[0]));
+  const channels=lost.filter(c=>c<=job.last).length;
+  return {minutes,channels,direct:minutes>0&&channels>0};
+}
+const time=m=>'10:'+String(m).padStart(2,'0');
+function operations(){
+  const grid=Array.from({length:48},(_,i)=>'<b class="'+(lost.includes(i+1)?'missing':'')+'">'+String(i+1).padStart(2,'0')+'</b>').join('');
+  const left='<h3>10:12–10:24 的历史记录</h3><div class="chans" role="img" aria-label="通道 1 到 29 有数据，30 到 48 缺失">'+grid+'</div><small>斜纹表示原始数据缺失。19 路都关联采集模块 M2，具体原因仍需核查。</small>'+
+    choice('recovery',['查看故障时段','查看复机后'],Number(state.recovered))+
+    (state.recovered?callout('10:32 · 已授权恢复记录','10:24 数据重新到达。复验后恢复 REC-v1 许可。历史缺口保持原样，样本状态由培养负责人另行确认。'):
+    callout('10:12 · 暂缓完整交付','缺失数据不能当作零活动。优先核对采集记录，同时查找受影响的任务。',true));
+  const right='<h3>核对任务依赖</h3>'+jobs.map(j=>{
+    const v=impact(j);
+    const text=v.direct?v.minutes+' 分钟 × '+v.channels+' 路':v.minutes?'通道无交集':'时段无交集';
+    return entry(j.id,time(j.start)+'–'+time(j.end)+' · C01–C'+j.last,text,v.direct);
+  }).join('')+'<p class="meta" style="margin-top:14px">交班事项</p><p>RUN-211 待评估重跑。AN-212 需复核参考依赖，AN-213 需复核恢复后的质量。</p>';
+  return frame('BIO-03　/　INC-19','48 路变成 29 路，哪些结果受影响？','按同一装载版本的时间和通道计算直接影响。设备恢复、样本适用和历史数据交付分别审核。',left,right,'所有时间均为同一模拟站点当地时间，区间含起点、不含终点。','回看样本来源');
+}
+function render(){
+  tabs.forEach((t,i)=>t.setAttribute('aria-pressed',String(i===state.stage)));
+  panel.innerHTML=[cultivation,integration,operations][state.stage]();
+}
+document.addEventListener('click',event=>{
+  const b=event.target.closest('button');
+  if(!b)return;
+  const d=b.dataset;
+  if('stage' in d)state.stage=Number(d.stage);
+  else if('next' in d)state.stage=(state.stage+1)%3;
+  else if('photo' in d)state.photo=Number(d.photo);
+  else if('task' in d)state.task=Number(d.task);
+  else if('recovery' in d)state.recovered=d.recovery==='1';
+  else return;
+  render();
+  if('next' in d)tabs[state.stage].focus();
+  else if(!('stage' in d)){
+    const key=Object.keys(d)[0];
+    panel.querySelector('[data-'+key+'="'+d[key]+'"]').focus({preventScroll:true});
+  }
+});
+render();
+</script>
+</body>
+</html>
