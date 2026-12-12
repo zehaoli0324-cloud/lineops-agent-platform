@@ -3,7 +3,7 @@
   "arm": "harness",
   "run_id": "organoid-v09-20261127-two-hour-v2-01",
   "files": {
-    "README.md": "d9a64e36336822e458309be5a6f03c0bbbfb42c99c2a9881235686a4591519c7",
+    "README.md": "2ea62fce518f923c39eab069986c9167b634f525f42d6a1ffea2d97a723cb0f0",
     "agent/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "agent/organoid/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "agent/organoid/attention.py": "630b18f67941ee12012c0e2beaeb196d16b9e3af5ad6f5d326ffcdbd8e9c213e",

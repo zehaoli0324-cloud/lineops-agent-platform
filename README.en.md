@@ -1,10 +1,22 @@
 # LineOps Agent Platform
 
-**A continuous-workload agent benchmark for an organoid imaging laboratory: acquire evidence, coordinate shared equipment, measure images, maintain records, and hand over safely.**
+**AI agents and lightweight equipment retrofits for biological computing.**
 
-[中文](README.md) · [Task](task/instruction.md) · [Deployment guide, Chinese](DEPLOYMENT.md) · [Data provenance](DATA.md)
+We are developing LineOps for neuronal culture labs and biological computer manufacturers. The proposed platform links microscopy, equipment logs, electrophysiology and task results to each chip. It would dispatch approved actions and verify their effects with fresh evidence.
 
-> **[Biocomputing product design (Chinese)](docs/biocomputing/README.md)** covers neural stem cell differentiation and brain organoid culture, system integration and acceptance, and ongoing operations. The [offline demo](docs/biocomputing/demo.html) replays synthetic records. The benchmark below covers simulated imaging only.
+[Product overview and industry examples](docs/biocomputing/README.md) · [Planar neuronal networks](docs/biocomputing/planar-networks.md) · [3D organoids](docs/biocomputing/organoids.md) · [中文](README.md)
+
+| Stage | Planned workflow | Deliverable |
+| --- | --- | --- |
+| Batch production of planar neuronal networks | Track growth, dispatch approved automated workflows and verify outcomes | Batch quality record with before-and-after evidence |
+| Assembly and acceptance | Check chip installation, fluid delivery and electrode connections. Assess biological activity, signal quality and task performance separately. Retest after repair | Acceptance report with permitted workloads |
+| Continuous operations | Investigate anomalies, adjust approved equipment settings, isolate faults and move eligible jobs. Verify recovery before resuming | Affected jobs, recovery evidence and limits on historical data |
+
+**Available today** — The repository includes a simulated organoid imaging benchmark and an [offline replay of a 3D organoid case](docs/biocomputing/demo.html). The product documents and replay are in Chinese. Planar-chip production, live intervention, cross-vendor integration and automated recovery still require field validation.
+
+## Reproducible research · Organoid imaging benchmark
+
+[Task](task/instruction.md) · [Deployment guide, Chinese](DEPLOYMENT.md) · [Data provenance](DATA.md)
 
 This repository ships a task, a simulated laboratory, a single-decision-agent harness, independent graders, and a frozen historical run. It needs no Codex installation or local model weights. New runs use a user-configured Responses API.
 

@@ -1,12 +1,22 @@
 # LineOps Agent Platform
 
-**面向神经类器官实验室的长时程 Agent 评测：在持续到来的成像需求中，完成取证、设备调度、形态记录和安全交接。**
+**面向生物计算机的设备运维智能体与轻量化硬件改造。**
 
-[English](README.en.md) · [题面](task/instruction.md) · [部署详解](DEPLOYMENT.md) · [数据来源](DATA.md) · [历史运行说明](ARCHIVE_README.md)
+我们正在为神经元培养实验室和生物计算机厂商开发 LineOps。平台将显微图像、设备日志、电信号与计算任务关联起来，让团队能追溯每块神经元芯片的生产、装机和运行记录。目标是在授权范围内调度设备处理异常，并用复测结果确认处理是否有效。
 
-> **[生物计算机三阶段产品设计](docs/biocomputing/README.md)** · [神经干细胞分化与类脑器官培养](docs/biocomputing/01-cultivation.md) → [上机与整机验收](docs/biocomputing/02-integration.md) → [运行与维护](docs/biocomputing/03-operations.md)
->
-> [下载后离线体验三阶段演示](docs/biocomputing/demo.html)。演示为模拟记录回放，产品设计与下方可复现的成像评测分开。
+[项目简介与行业案例](docs/biocomputing/README.md) · [二维神经元网络方案](docs/biocomputing/planar-networks.md) · [三维类脑器官方案](docs/biocomputing/organoids.md) · [English](README.en.md)
+
+| 产品阶段 | 智能体计划承担的工作 | 用户收到什么 |
+| --- | --- | --- |
+| 二维神经元网络批量制备 | 追踪生长状态，发现异常后调用经授权的自动化实验流程，持续复查 | 批次质控记录与干预前后对照 |
+| 生物计算机组装与验收 | 辅助安装核对，检查供液和电极连接，分项验证生物活性、电信号质量与计算性能，返修后自动复测 | 包含任务许可范围的整机验收报告 |
+| 持续运行与维护 | 排查异常来源，按授权调整设备参数、隔离故障、迁移适用任务，复测后恢复运行 | 受影响任务清单、恢复依据与历史数据限制 |
+
+**当前进度**　仓库提供可运行的类器官成像评测和[三维样本离线演示](docs/biocomputing/demo.html)。二维芯片生产、真实设备自动干预、跨品牌适配与运行恢复均为待验证的产品设计。演示使用模拟记录，下载后可在浏览器中打开。
+
+## 可复现研究 · 神经类器官成像评测
+
+[题面](task/instruction.md) · [部署详解](DEPLOYMENT.md) · [数据来源](DATA.md) · [历史运行说明](ARCHIVE_README.md)
 
 这是一套可运行的研究题包，包含模拟实验室、公开工具、单决策 Agent harness、独立评分器和一次完整的历史运行记录。它考察模型能否在预算和设备约束下持续完成工作，并留下可核对的证据。
 
@@ -166,7 +176,7 @@ python3 run.py --grade-run runs/harness-01
 ## 仓库结构
 
 ```text
-docs/biocomputing/     三阶段产品设计和只读交互演示（模拟数据）
+docs/biocomputing/     二维芯片与三维类器官产品文档、三维样本离线演示
 task/                  题面、模拟服务、数据、独立评分器、作者参考解
 agent/organoid/        冻结的 harness、上下文、注意力路由与组件评分
 deploy/                可移植 API 网关、容器构建文件、网关测试
